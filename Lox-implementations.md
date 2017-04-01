@@ -1,0 +1,22 @@
+Some brave readers are implementing Lox (or variants thereof) and are making them open source. Particularly brave readers are porting it to other languages. Here are some of them:
+
+* **C++:** [ikatanic/lox-cpp](https://github.com/ikatanic/lox-cpp)
+* **C#:** [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp),
+    [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox)
+* **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox)
+* **Go:** [paulja/glox](https://github.com/paulja/glox)
+* **Haskell:** [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox)
+* **Java:** [fsacer/FailLang](https://github.com/fsacer/FailLang)
+* **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js)
+* **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox)
+* **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
+* **Python:** [selectnull/pylox](https://github.com/selectnull/pylox)
+* **Rust:** [rodaine/rlox](https://github.com/rodaine/rlox),
+    [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr),
+    [mariosangiorgio/rulox](https://github.com/mariosangiorgio/rulox)
+* **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
+* **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
+    [hashemi/slox](https://github.com/hashemi/slox)
+* **Wren:** [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
+
+Are you porting jlox or clox to another language? Feel free to add it to this page!
