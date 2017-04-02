@@ -18,5 +18,6 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
     [hashemi/slox](https://github.com/hashemi/slox)
 * **Wren:** [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
+* **Haskell:** [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox)
 
 Are you porting jlox or clox to another language? Feel free to add it to this page!
