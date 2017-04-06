@@ -10,6 +10,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js)
 * **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox)
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
+* **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
 * **Python:** [selectnull/pylox](https://github.com/selectnull/pylox)
 * **Rust:** [rodaine/rlox](https://github.com/rodaine/rlox),
     [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr),
