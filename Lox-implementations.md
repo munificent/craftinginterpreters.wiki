@@ -11,6 +11,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox)
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
 * **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
+* **PHP:** [minirop/plox](https://github.com/minirop/plox)
 * **Python:** [selectnull/pylox](https://github.com/selectnull/pylox)
 * **Rust:** [rodaine/rlox](https://github.com/rodaine/rlox),
     [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr),
