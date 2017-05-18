@@ -7,7 +7,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Dart:** [rkirsling/dlox](https://github.com/rkirsling/dlox)
 * **Erlang:** [colefichter/lox](https://github.com/colefichter/lox)
 * **Go:** [paulja/glox](https://github.com/paulja/glox)
-* **Haskell:** [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox)
+* **Haskell:** [Pseudonymous-Programmer/hlox](https://github.com/Pseudonymous-Programmer/hlox)
 * **Java:** [fsacer/FailLang](https://github.com/fsacer/FailLang)
 * **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js)
 * **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox)
