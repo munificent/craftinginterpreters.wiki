@@ -6,7 +6,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox)
 * **Dart:** [rkirsling/dlox](https://github.com/rkirsling/dlox)
 * **Erlang:** [colefichter/lox](https://github.com/colefichter/lox)
-* **Go:** [paulja/glox](https://github.com/paulja/glox)
+* **Go:** [paulja/glox](https://github.com/paulja/glox), [pravj/glox](https://github.com/pravj/glox)
 * **Haskell:** [Pseudonymous-Programmer/hlox](https://github.com/Pseudonymous-Programmer/hlox)
 * **Java:** [fsacer/FailLang](https://github.com/fsacer/FailLang)
 * **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js)
