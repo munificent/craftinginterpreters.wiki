@@ -15,7 +15,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
 * **PHP:** [minirop/plox](https://github.com/minirop/plox)
 * **Python:** [JHonaker/pylox](https://github.com/JHonaker/pylox),
-    [selectnull/pylox](https://github.com/selectnull/pylox)
+    [selectnull/pylox](https://github.com/selectnull/pylox),
+    [moreati/pylox](https://github.com/moreati/pylox)
 * **Rust:** [rodaine/rlox](https://github.com/rodaine/rlox),
     [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr),
     [mariosangiorgio/rulox](https://github.com/mariosangiorgio/rulox)
