@@ -4,6 +4,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **C#:** [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp),
     [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox)
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox)
+* **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
 * **Dart:** [rkirsling/dlox](https://github.com/rkirsling/dlox)
 * **Erlang:** [colefichter/lox](https://github.com/colefichter/lox)
 * **Go:** [paulja/glox](https://github.com/paulja/glox), [pravj/glox](https://github.com/pravj/glox), [dabbertorres/golox](https://github.com/dabbertorres/golox)
