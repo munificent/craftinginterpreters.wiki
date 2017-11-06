@@ -22,7 +22,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr),
     [mariosangiorgio/rulox](https://github.com/mariosangiorgio/rulox),
     [Lapz/rox](https://github.com/Lapz/rox),
-    [alisww/lax](https://github.com/alisww/lax)
+    [alisww/lax](https://github.com/alisww/lax),
+    [silmeth/yarli](https://github.com/silmeth/yarli)
 
 * **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
 * **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
