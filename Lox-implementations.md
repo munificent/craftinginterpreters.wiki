@@ -14,6 +14,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js), [h2oboi89/nlox](https://github.com/h2oboi89/nlox)
 * **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox), [Sharparam/klox](https://github.com/Sharparam/klox)
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
+* **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox)
 * **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
 * **PHP:** [minirop/plox](https://github.com/minirop/plox)
 * **Python:** [JHonaker/pylox](https://github.com/JHonaker/pylox),
