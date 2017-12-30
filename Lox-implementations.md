@@ -29,7 +29,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 
 * **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
 * **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
-    [hashemi/slox](https://github.com/hashemi/slox)
+    [hashemi/slox](https://github.com/hashemi/slox), [eirikvaa/slox](https://github.com/eirikvaa/slox)
 * **Wren:** [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
 
 Are you porting jlox or clox to another language? Feel free to add it to this page!
