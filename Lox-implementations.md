@@ -2,7 +2,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 
 * **C++:** [ikatanic/lox-cpp](https://github.com/ikatanic/lox-cpp), [aggsol/lox-simple](https://github.com/aggsol/lox-simple), [paymaan/lox-cpp](https://github.com/paymaan/lox-cpp)
 * **C#:** [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp),
-    [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox)
+    [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox), [shasta9/nlox](https://github.com/shasta9/nlox)
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox)
 * **Crystal:** [rebeccabuckingham/crystal-craftinginterpreters](https://github.com/rebeccabuckingham/crystal-craftinginterpreters)
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
