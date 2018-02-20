@@ -31,7 +31,9 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 
 * **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
 * **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
-    [hashemi/slox](https://github.com/hashemi/slox), [eirikvaa/slox](https://github.com/eirikvaa/slox)
+    [hashemi/slox](https://github.com/hashemi/slox),
+    [eirikvaa/slox](https://github.com/eirikvaa/slox),
+    [bslox](https://github.com/hashemi/bslox) (bytecode)
 * **Wren:** [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
 * **Haxe**: [wartman/HxLox](https://github.com/wartman/HxLox)
 
