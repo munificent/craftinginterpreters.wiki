@@ -3,7 +3,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **C:** [tinwe6/loxi](https://github.com/tinwe6/loxi)
 * **C++:** [ikatanic/lox-cpp](https://github.com/ikatanic/lox-cpp), [aggsol/lox-simple](https://github.com/aggsol/lox-simple), [spraza/lox-cpp](https://github.com/spraza/lox-cpp)
 * **C#:** [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp),
-    [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox), [shasta9/nlox](https://github.com/shasta9/nlox)
+    [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox), [shasta9/nlox](https://github.com/shasta9/nlox), [MadHed/lox.net](https://github.com/MadHed/lox.net)
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox)
 * **Crystal:** [rebeccabuckingham/crystal-craftinginterpreters](https://github.com/rebeccabuckingham/crystal-craftinginterpreters)
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
