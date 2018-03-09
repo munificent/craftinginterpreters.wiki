@@ -24,7 +24,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Rust:** [rodaine/rlox](https://github.com/rodaine/rlox),
     [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr),
     [mariosangiorgio/rulox](https://github.com/mariosangiorgio/rulox),
-    [Lapz/rox](https://github.com/Lapz/rox),
+    [Lapz/rox](https://github.com/Lapz/tox),
     [alisww/lax](https://github.com/alisww/lax),
     [silmeth/yarli](https://github.com/silmeth/yarli),
     [AaronStGeorge/cat-lox](https://github.com/AaronStGeorge/cat-lox),
