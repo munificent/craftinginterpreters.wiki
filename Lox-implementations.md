@@ -1,19 +1,30 @@
 Some brave readers are implementing Lox (or variants thereof) and are making them open source. Particularly brave readers are porting it to other languages. Here are some of them:
 
 * **C:** [tinwe6/loxi](https://github.com/tinwe6/loxi)
-* **C++:** [ikatanic/lox-cpp](https://github.com/ikatanic/lox-cpp), [aggsol/lox-simple](https://github.com/aggsol/lox-simple), [spraza/lox-cpp](https://github.com/spraza/lox-cpp), [ThorNielsen/loxint](https://github.com/ThorNielsen/loxint)
+* **C++:** [ikatanic/lox-cpp](https://github.com/ikatanic/lox-cpp),
+    [aggsol/lox-simple](https://github.com/aggsol/lox-simple),
+    [spraza/lox-cpp](https://github.com/spraza/lox-cpp),
+    [ThorNielsen/loxint](https://github.com/ThorNielsen/loxint),
+    [rkirsling/cclox](https://github.com/rkirsling/cclox)
 * **C#:** [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp),
-    [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox), [shasta9/nlox](https://github.com/shasta9/nlox), [MadHed/lox.net](https://github.com/MadHed/lox.net)
+    [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox),
+    [shasta9/nlox](https://github.com/shasta9/nlox),
+    [MadHed/lox.net](https://github.com/MadHed/lox.net)
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox)
 * **Crystal:** [rebeccabuckingham/crystal-craftinginterpreters](https://github.com/rebeccabuckingham/crystal-craftinginterpreters)
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
 * **Dart:** [rkirsling/dlox](https://github.com/rkirsling/dlox)
 * **Erlang:** [colefichter/lox](https://github.com/colefichter/lox)
-* **Go:** [paulja/glox](https://github.com/paulja/glox), [pravj/glox](https://github.com/pravj/glox), [dabbertorres/golox](https://github.com/dabbertorres/golox)
-* **Haskell:** [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox),[ccntrq/loxomotive](https://github.com/ccntrq/loxomotive)
+* **Go:** [paulja/glox](https://github.com/paulja/glox),
+    [pravj/glox](https://github.com/pravj/glox),
+    [dabbertorres/golox](https://github.com/dabbertorres/golox)
+* **Haskell:** [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox),
+    [ccntrq/loxomotive](https://github.com/ccntrq/loxomotive)
 * **Java:** [fsacer/FailLang](https://github.com/fsacer/FailLang)
-* **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js), [h2oboi89/nlox](https://github.com/h2oboi89/nlox)
-* **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox), [Sharparam/klox](https://github.com/Sharparam/klox)
+* **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js),
+    [h2oboi89/nlox](https://github.com/h2oboi89/nlox)
+* **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox),
+    [Sharparam/klox](https://github.com/Sharparam/klox)
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
 * **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox)
 * **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
@@ -29,7 +40,6 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [silmeth/yarli](https://github.com/silmeth/yarli),
     [AaronStGeorge/cat-lox](https://github.com/AaronStGeorge/cat-lox),
     [mayhewj/lox](https://github.com/mayhewj/lox)
-
 * **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
 * **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
     [hashemi/slox](https://github.com/hashemi/slox),
