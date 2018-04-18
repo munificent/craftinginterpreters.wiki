@@ -6,7 +6,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [spraza/lox-cpp](https://github.com/spraza/lox-cpp),
     [ThorNielsen/loxint](https://github.com/ThorNielsen/loxint),
     [rkirsling/cclox](https://github.com/rkirsling/cclox),
-    [mspraggs/loxx](https://github.com/mspraggs/loxx)
+    [mspraggs/loxx](https://github.com/mspraggs/loxx),
+    [Jeff-Mott-OR/cpplox](https://github.com/Jeff-Mott-OR/cpplox)
 * **C#:** [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp),
     [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox),
     [shasta9/nlox](https://github.com/shasta9/nlox),
