@@ -18,7 +18,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
 * **Dart:** [rkirsling/dlox](https://github.com/rkirsling/dlox)
 * **Erlang:** [colefichter/lox](https://github.com/colefichter/lox)
-* **F#:** [jmonasterio/flox_sharp_interpreter] https://github.com/jmonasterio/flox_sharp_interpreter
+* **F#:** [jmonasterio/flox_sharp_interpreter] (https://github.com/jmonasterio/flox_sharp_interpreter)
 * **Go:** [paulja/glox](https://github.com/paulja/glox),
     [pravj/glox](https://github.com/pravj/glox),
     [dabbertorres/golox](https://github.com/dabbertorres/golox)
