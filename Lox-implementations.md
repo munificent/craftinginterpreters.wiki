@@ -18,6 +18,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
 * **Dart:** [rkirsling/dlox](https://github.com/rkirsling/dlox)
 * **Erlang:** [colefichter/lox](https://github.com/colefichter/lox)
+* **F#:** [jmonasterio/flox_sharp_interpreter] https://github.com/jmonasterio/flox_sharp_interpreter
 * **Go:** [paulja/glox](https://github.com/paulja/glox),
     [pravj/glox](https://github.com/pravj/glox),
     [dabbertorres/golox](https://github.com/dabbertorres/golox)
@@ -50,5 +51,6 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [hashemi/bslox](https://github.com/hashemi/bslox) (bytecode)
 * **Wren:** [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
 * **Haxe**: [wartman/HxLox](https://github.com/wartman/HxLox)
+* **Zig**: [jmonasterio/zlox_zig_interpreter](https://github.com/jmonasterio/zlox_zig_interpreter)
 
 Are you porting jlox or clox to another language? Feel free to add it to this page!
