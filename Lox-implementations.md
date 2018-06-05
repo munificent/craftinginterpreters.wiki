@@ -2,7 +2,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 
 * **C:** [tinwe6/loxi](https://github.com/tinwe6/loxi)
 * **C++:** [ikatanic/lox-cpp](https://github.com/ikatanic/lox-cpp),
-    [aggsol/lox-simple](https://github.com/aggsol/lox-simple),
+    [aggsol/lox-simple](https://gitlab.com/aggsol/lox-simple),
     [spraza/lox-cpp](https://github.com/spraza/lox-cpp),
     [ThorNielsen/loxint](https://github.com/ThorNielsen/loxint),
     [rkirsling/cclox](https://github.com/rkirsling/cclox),
