@@ -31,7 +31,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox),
     [Sharparam/klox](https://github.com/Sharparam/klox)
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
-* **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [BarelyMalicious/crafty](https://github.com/BarelyMalicious/crafty)
+* **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [BarelyMalicious/crafty](https://github.com/BarelyMalicious/crafty) (treewalk), [BarelyMalicious/enloxcy](https://github.com/BarelyMalicious/enloxcy) (bytecode)
 * **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
 * **PHP:** [minirop/plox](https://github.com/minirop/plox)
 * **Python:** [JHonaker/pylox](https://github.com/JHonaker/pylox),
