@@ -1,6 +1,6 @@
 Some brave readers are implementing Lox (or variants thereof) and are making them open source. Particularly brave readers are porting it to other languages. Here are some of them:
 
-* **C:** [tinwe6/loxi](https://github.com/tinwe6/loxi), [jalalmostafa/clox](https://github.com/jalalmostafa/clox)
+* **C:** [tinwe6/loxi](https://github.com/tinwe6/loxi), [jalalmostafa/clox](https://github.com/jalalmostafa/clox) [KOREAN139/clox](https://github.com/KOREAN139/clox)
 * **C++:** [ikatanic/lox-cpp](https://github.com/ikatanic/lox-cpp),
     [aggsol/lox-simple](https://gitlab.com/aggsol/lox-simple),
     [spraza/lox-cpp](https://github.com/spraza/lox-cpp),
