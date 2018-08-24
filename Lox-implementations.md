@@ -19,6 +19,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Dart:** [rkirsling/dlox](https://github.com/rkirsling/dlox)
 * **Erlang:** [colefichter/lox](https://github.com/colefichter/lox)
 * **F#:** [jmonasterio/flox_sharp_interpreter](https://github.com/jmonasterio/flox_sharp_interpreter)
+* **GDScript** [AlexAndDraw/GoldiLox](https://github.com/AlexAndDraw/GoldiLox)
 * **Go:** [paulja/glox](https://github.com/paulja/glox),
     [pravj/glox](https://github.com/pravj/glox),
     [dabbertorres/golox](https://github.com/dabbertorres/golox)
