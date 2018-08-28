@@ -22,7 +22,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **GDScript** [AlexAndDraw/GoldiLox](https://github.com/AlexAndDraw/GoldiLox)
 * **Go:** [paulja/glox](https://github.com/paulja/glox),
     [pravj/glox](https://github.com/pravj/glox),
-    [dabbertorres/golox](https://github.com/dabbertorres/golox)
+    [dabbertorres/golox](https://github.com/dabbertorres/golox),
+    [aliwalker/golox](https://github.com/aliwalker/golox)
 * **Haskell:** [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox),
     [ccntrq/loxomotive](https://github.com/ccntrq/loxomotive)
 * **Haxe**: [wartman/HxLox](https://github.com/wartman/HxLox)
