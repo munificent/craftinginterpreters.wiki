@@ -34,6 +34,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [h2oboi89/nlox](https://github.com/h2oboi89/nlox)
 * **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox),
     [Sharparam/klox](https://github.com/Sharparam/klox)
+* **Lox:** [benhoyt/loxlox](https://github.com/benhoyt/loxlox) ([article](https://benhoyt.com/writings/loxlox/))
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
 * **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox)
 * **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
