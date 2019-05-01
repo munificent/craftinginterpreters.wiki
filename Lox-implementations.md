@@ -30,7 +30,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Haskell:** [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox),
     [ccntrq/loxomotive](https://github.com/ccntrq/loxomotive)
 * **Haxe**: [wartman/HxLox](https://github.com/wartman/HxLox)
-* **Java:** [fsacer/FailLang](https://github.com/fsacer/FailLang), [Geert-Guldentops/jlox](https://github.com/geertguldentops/jlox), [Dandigit/pl-projects/jlox](https://github.com/Dandigit/pl-projects/tree/master/jlox), [caique/jlox](https://github.com/caique/jlox)
+* **Java:** [fsacer/FailLang](https://github.com/fsacer/FailLang), [Geert-Guldentops/jlox](https://github.com/geertguldentops/jlox), [Dandigit/pl-projects/jlox](https://github.com/Dandigit/pl-projects/tree/master/jlox), [caique/jlox](https://github.com/caique/jlox)[supergrecko/lox](https://github.com/supergrecko/lox)
 [vighneshq/jlox](https://github.com/vighneshq/jlox)
 * **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js),
     [h2oboi89/nlox](https://github.com/h2oboi89/nlox)
