@@ -60,6 +60,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [eirikvaa/slox](https://github.com/eirikvaa/slox),
     [hashemi/bslox](https://github.com/hashemi/bslox) (bytecode)
 * **Wren:** [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
-* **Zig**: [jmonasterio/zlox_zig_interpreter](https://github.com/jmonasterio/zlox_zig_interpreter)
+* **Zig**: [jmonasterio/zlox_zig_interpreter](https://github.com/jmonasterio/zlox_zig_interpreter),
+    [raulgrell/zox](https://github.com/raulgrell/zox) (bytecode)
 
 Are you porting jlox or clox to another language? Feel free to add it to this page!
