@@ -9,6 +9,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [mspraggs/loxx](https://github.com/mspraggs/loxx),
     [Jeff-Mott-OR/cpplox](https://github.com/Jeff-Mott-OR/cpplox),
     [hashemi/cloxpp](https://github.com/hashemi/cloxpp) (bytecode)
+    [ASMlover/loxcc](https://github.com/ASMlover/loxcc) (interpreter & bytecode)
 * **C#:** [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp),
     [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox),
     [shasta9/nlox](https://github.com/shasta9/nlox),
