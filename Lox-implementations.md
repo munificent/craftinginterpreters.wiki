@@ -56,7 +56,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [alisww/lax](https://github.com/alisww/lax),
     [silmeth/yarli](https://github.com/silmeth/yarli),
     [AaronStGeorge/cat-lox](https://github.com/AaronStGeorge/cat-lox),
-    [mayhewj/lox](https://github.com/mayhewj/lox)
+    [mayhewj/lox](https://github.com/mayhewj/lox),
+    [fangerm/cloxrs](https://github.com/fangerm/cloxrs)
 * **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
 * **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
     [hashemi/slox](https://github.com/hashemi/slox),
