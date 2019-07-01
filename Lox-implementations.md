@@ -67,5 +67,5 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Wren:** [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
 * **Zig**: [jmonasterio/zlox_zig_interpreter](https://github.com/jmonasterio/zlox_zig_interpreter),
     [raulgrell/zox](https://github.com/raulgrell/zox) (bytecode)
-
+* **Delphi**:[bru32/PLOX](https://github.com/bru32/PLOX) (scanner)
 Are you porting jlox or clox to another language? Feel free to add it to this page!
