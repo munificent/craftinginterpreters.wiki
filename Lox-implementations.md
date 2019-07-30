@@ -29,6 +29,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [dabbertorres/golox](https://github.com/dabbertorres/golox),
     [aliwalker/golox](https://github.com/aliwalker/golox),
     [marcopacini/go-lox](https://github.com/marcopacini/go-lox)
+    [mohitranka/golox](https://github.com/mohitranka/golox)
 * **Haskell:** [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox),
     [ccntrq/loxomotive](https://github.com/ccntrq/loxomotive)
 * **Haxe**: [wartman/HxLox](https://github.com/wartman/HxLox)
