@@ -15,7 +15,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [shasta9/nlox](https://github.com/shasta9/nlox),
     [MadHed/lox.net](https://github.com/MadHed/lox.net),
     [richsoft/CsLox](https://github.com/richsoft/CsLox),
-[JasperDre/CSLox](https://github.com/JasperDre/Scripting-language-interpreter)
+    [JasperDre/CSLox](https://github.com/JasperDre/Scripting-language-interpreter),
+    [Nyhilo/NovaLox](https://github.com/Nyhilo/NovaLox)
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox), [heimp/ceylox](https://github.com/heimp/ceylox)
 * **Crystal:** [rebeccabuckingham/crystal-craftinginterpreters](https://github.com/rebeccabuckingham/crystal-craftinginterpreters), [sauer2/crystalline-lox](https://github.com/sauer2/crystalline-lox)
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
