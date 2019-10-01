@@ -69,7 +69,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [hashemi/slox](https://github.com/hashemi/slox),
     [eirikvaa/slox](https://github.com/eirikvaa/slox),
     [hashemi/bslox](https://github.com/hashemi/bslox) (bytecode)
-* **Typescript:** [jeroenptrs/tslox](https://github.com/jeroenptrs/tslox)
+* **Typescript:** [jeroenptrs/tslox](https://github.com/jeroenptrs/tslox), [quantomistro/lox.ts](https://github.com/quantomistro/lox.ts)
 * **Wren:** [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
 * **Zig**: [jmonasterio/zlox_zig_interpreter](https://github.com/jmonasterio/zlox_zig_interpreter),
     [raulgrell/zox](https://github.com/raulgrell/zox) (bytecode)
