@@ -53,7 +53,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [selectnull/pylox](https://github.com/selectnull/pylox),
     [moreati/pylox](https://github.com/moreati/pylox),
     [mjx/pylox](https://github.com/marcjourneux/pylox),
-    [kathleenbanawa/pylox](https://github.com/kathleenbanawa/pylox)
+    [kathleenbanawa/pylox](https://github.com/kathleenbanawa/pylox)[kinshukk/pyterpreter](https://github.com/kinshukk/pyterpreter)
 * **Rust:** [rodaine/rlox](https://github.com/rodaine/rlox),
     [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr),
     [mariosangiorgio/rulox](https://github.com/mariosangiorgio/rulox),
