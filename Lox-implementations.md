@@ -35,8 +35,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Haskell:** [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox),
     [ccntrq/loxomotive](https://github.com/ccntrq/loxomotive)
 * **Haxe**: [wartman/HxLox](https://github.com/wartman/HxLox)
-* **Java:** [fsacer/FailLang](https://github.com/fsacer/FailLang), [Geert-Guldentops/jlox](https://github.com/geertguldentops/jlox), [Dandigit/pl-projects/jlox](https://github.com/Dandigit/pl-projects/tree/master/jlox), [caique/jlox](https://github.com/caique/jlox), [supergrecko/jlox](https://github.com/supergrecko/jlox), [JasperDre/JLox](https://github.com/JasperDre/Scripting-language-interpreter)
-[vighneshq/jlox](https://github.com/vighneshq/jlox),[AmrDeveloper/Tank](https://github.com/AmrDeveloper/Tank),[BlinkLang/BlinkLang](https://github.com/BlinkLang/BlinkLang)
+* **Java:** [fsacer/FailLang](https://github.com/fsacer/FailLang), [Geert-Guldentops/jlox](https://github.com/geertguldentops/jlox), [Dandigit/pl-projects/jlox](https://github.com/Dandigit/pl-projects/tree/master/jlox), [caique/jlox](https://github.com/caique/jlox), [JasperDre/JLox](https://github.com/JasperDre/Scripting-language-interpreter), [vighneshq/jlox](https://github.com/vighneshq/jlox),[AmrDeveloper/Tank](https://github.com/AmrDeveloper/Tank), [BlinkLang/BlinkLang](https://github.com/BlinkLang/BlinkLang)
 * **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js),
     [h2oboi89/nlox](https://github.com/h2oboi89/nlox),[davidhfriedman/jslox](https://github.com/davidhfriedman/jslox)
 * **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox),
