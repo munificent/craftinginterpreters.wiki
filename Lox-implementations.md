@@ -16,7 +16,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [MadHed/lox.net](https://github.com/MadHed/lox.net),
     [richsoft/CsLox](https://github.com/richsoft/CsLox),
     [JasperDre/CSLox](https://github.com/JasperDre/Scripting-language-interpreter),
-    [Nyhilo/NovaLox](https://github.com/Nyhilo/NovaLox)
+    [Nyhilo/NovaLox](https://github.com/Nyhilo/NovaLox),
+    [h2oboi89/lox](https://github.com/h2oboi89/lox)
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox), [heimp/ceylox](https://github.com/heimp/ceylox)
 * **Crystal:** [rebeccabuckingham/crystal-craftinginterpreters](https://github.com/rebeccabuckingham/crystal-craftinginterpreters), [sauer2/crystalline-lox](https://github.com/sauer2/crystalline-lox)
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
@@ -36,8 +37,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [ccntrq/loxomotive](https://github.com/ccntrq/loxomotive)
 * **Haxe**: [wartman/HxLox](https://github.com/wartman/HxLox)
 * **Java:** [fsacer/FailLang](https://github.com/fsacer/FailLang), [Geert-Guldentops/jlox](https://github.com/geertguldentops/jlox), [Dandigit/pl-projects/jlox](https://github.com/Dandigit/pl-projects/tree/master/jlox), [caique/jlox](https://github.com/caique/jlox), [JasperDre/JLox](https://github.com/JasperDre/Scripting-language-interpreter), [vighneshq/jlox](https://github.com/vighneshq/jlox),[AmrDeveloper/Tank](https://github.com/AmrDeveloper/Tank), [BlinkLang/BlinkLang](https://github.com/BlinkLang/BlinkLang)
-* **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js),
-    [h2oboi89/nlox](https://github.com/h2oboi89/nlox),[davidhfriedman/jslox](https://github.com/davidhfriedman/jslox)
+* **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js),[davidhfriedman/jslox](https://github.com/davidhfriedman/jslox)
 * **Kotlin:** [GraydenH/klox](https://github.com/GraydenH/klox),
     [Sharparam/klox](https://github.com/Sharparam/klox), 
     [mhashim6/klox](https://github.com/mhashim6/klox),
