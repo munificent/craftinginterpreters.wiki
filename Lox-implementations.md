@@ -66,6 +66,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [yanchith/relox](https://github.com/yanchith/relox),
     [toyboot4e/loxrs](https://github.com/toyboot4e/loxrs) (interpreter)
     [jonnyboyC/spacelox](https://github.com/jonnyboyC/spacelox)
+    [jeschkies/lox-rs](https://github.com/jeschkies/lox-rs) (interpreter)
 * **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
 * **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
     [hashemi/slox](https://github.com/hashemi/slox),
