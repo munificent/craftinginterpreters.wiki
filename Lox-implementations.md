@@ -69,6 +69,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [jonnyboyC/spacelox](https://github.com/jonnyboyC/spacelox),
     [jeschkies/lox-rs](https://github.com/jeschkies/lox-rs) (interpreter),
     [darksecond/lox](https://github.com/darksecond/lox)
+* **Scala:** [bencwallace/slox](https://github.com/bencwallace/slox)
 * **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
 * **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
     [hashemi/slox](https://github.com/hashemi/slox),
