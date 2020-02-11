@@ -46,7 +46,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [fangerm/klox](https://github.com/fangerm/klox)
 * **Lox:** [benhoyt/loxlox](https://github.com/benhoyt/loxlox) ([article](https://benhoyt.com/writings/loxlox/))
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
-* **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox)
+* **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [nc-x/crafty](https://github.com/nc-x/crafty)
 * **OCaml:** [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon)
 * **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
 * **PHP:** [minirop/plox](https://github.com/minirop/plox)
