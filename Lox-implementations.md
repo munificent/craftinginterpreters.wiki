@@ -24,7 +24,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox), [heimp/ceylox](https://github.com/heimp/ceylox)
 * **Crystal:** [rebeccabuckingham/crystal-craftinginterpreters](https://github.com/rebeccabuckingham/crystal-craftinginterpreters), [sauer2/crystalline-lox](https://github.com/sauer2/crystalline-lox)
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
-* **Dart:** [rkirsling/dlox](https://github.com/rkirsling/dlox), [sma/lox](https://github.com/sma/lox)
+* **Dart:** [rkirsling/dlox](https://github.com/rkirsling/dlox), [sma/lox](https://github.com/sma/lox), [adeys/dlox](https://github.com/adeys/lox)
 * **Elixir:** [guilhermeleobas/elox](https://github.com/guilhermeleobas/elox)
 * **Erlang:** [colefichter/lox](https://github.com/colefichter/lox)
 * **F#:** [jmonasterio/flox_sharp_interpreter](https://github.com/jmonasterio/flox_sharp_interpreter)
