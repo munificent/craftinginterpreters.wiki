@@ -61,7 +61,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js),[davidhfriedman/jslox](https://github.com/davidhfriedman/jslox)
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
 * **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [nc-x/crafty](https://github.com/nc-x/crafty)
-* **OCaml:** [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon)
+* **OCaml:** [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon), [samarthkishor/crafting-interpreters-ocaml](https://github.com/samarthkishor/ocamlox) (interpreter)
 * **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
 * **PHP:** [minirop/plox](https://github.com/minirop/plox)
 * **Python:** [JHonaker/pylox](https://github.com/JHonaker/pylox),
