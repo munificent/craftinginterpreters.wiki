@@ -59,7 +59,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [BlinkLang/BlinkLang](https://github.com/BlinkLang/BlinkLang), 
     [SayedHajaj/DrawLang](https://github.com/sayedhajaj/Drawlang) ([article](https://sayedhajaj.com/posts/announcing%20draw%20lang)),
     [perlun/jlox](https://github.com/perlun/jlox) (incomplete)
-* **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js),[davidhfriedman/jslox](https://github.com/davidhfriedman/jslox),[danman113/YALI.js](https://github.com/danman113/YALI.js)
+* **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js), [davidhfriedman/jslox](https://github.com/davidhfriedman/jslox), [danman113/YALI.js](https://github.com/danman113/YALI.js)
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
 * **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [nc-x/crafty](https://github.com/nc-x/crafty)
 * **OCaml:** [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon), [samarthkishor/ocamlox](https://github.com/samarthkishor/crafting-interpreters) (interpreter)
@@ -96,6 +96,6 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Wren:** [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
 * **Zig**: [jmonasterio/zlox_zig_interpreter](https://github.com/jmonasterio/zlox_zig_interpreter),
     [raulgrell/zox](https://github.com/raulgrell/zox) (bytecode)
-* **Delphi**:[bru32/PLOX](https://github.com/bru32/PLOX) (scanner), [MarcelloMello/jlox](https://github.com/marcelomelofreitas/lox-pascal) (interpreter),[MarcelloMello/clox](https://github.com/marcelomelofreitas/lox) (bytecode)
+* **Delphi**:[bru32/PLOX](https://github.com/bru32/PLOX) (scanner), [MarcelloMello/jlox](https://github.com/marcelomelofreitas/lox-pascal) (interpreter), [MarcelloMello/clox](https://github.com/marcelomelofreitas/lox) (bytecode)
 
 Are you porting jlox or clox to another language? Feel free to add it to this page!
