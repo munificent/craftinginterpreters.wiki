@@ -59,7 +59,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [BlinkLang/BlinkLang](https://github.com/BlinkLang/BlinkLang), 
     [SayedHajaj/DrawLang](https://github.com/sayedhajaj/Drawlang) ([article](https://sayedhajaj.com/posts/announcing%20draw%20lang)),
     [perlun/jlox](https://github.com/perlun/jlox) (incomplete)
-* **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js),[davidhfriedman/jslox](https://github.com/davidhfriedman/jslox)
+* **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js),[davidhfriedman/jslox](https://github.com/davidhfriedman/jslox),[danman113/YALI.js](https://github.com/danman113/YALI.js)
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
 * **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [nc-x/crafty](https://github.com/nc-x/crafty)
 * **OCaml:** [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon), [samarthkishor/ocamlox](https://github.com/samarthkishor/crafting-interpreters) (interpreter)
