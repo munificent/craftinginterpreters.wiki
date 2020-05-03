@@ -96,7 +96,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Typescript:** [jeroenptrs/tslox](https://github.com/jeroenptrs/tslox), [quantomistro/lox.ts](https://github.com/quantomistro/lox.ts)
 * **Wren:** [CodogoFreddie/wlox](https://github.com/CodogoFreddie/wlox)
 * **Zig**: [jmonasterio/zlox_zig_interpreter](https://github.com/jmonasterio/zlox_zig_interpreter),
-    [raulgrell/zox](https://github.com/raulgrell/zox) (bytecode)
+    [raulgrell/zox](https://github.com/raulgrell/zox) (bytecode), [jwmerrill/zig-lox](https://github.com/jwmerrill/zig-lox/) (bytecode)
 * **Delphi**:[bru32/PLOX](https://github.com/bru32/PLOX) (scanner), [MarcelloMello/jlox](https://github.com/marcelomelofreitas/lox-pascal) (interpreter), [MarcelloMello/clox](https://github.com/marcelomelofreitas/lox) (bytecode)
 
 Are you porting jlox or clox to another language? Feel free to add it to this page!
