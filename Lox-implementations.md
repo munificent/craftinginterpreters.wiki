@@ -31,7 +31,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [h2oboi89/lox](https://github.com/h2oboi89/lox),
     [jonnyboyC/cs-Lox](https://github.com/jonnyboyC/cs-Lox),
     [perlun/cslox](https://github.com/perlun/cslox) (incomplete),
-    [LoxScript](https://github.com/ZaneDubya/LoxScript)
+    [LoxScript](https://github.com/ZaneDubya/LoxScript),
+    [mrahhal/CSharpLox](https://github.com/mrahhal/CSharpLox)
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox), [heimp/ceylox](https://github.com/heimp/ceylox)
 * **Crystal:** [rebeccabuckingham/crystal-craftinginterpreters](https://github.com/rebeccabuckingham/crystal-craftinginterpreters), [sauer2/crystalline-lox](https://github.com/sauer2/crystalline-lox)
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
