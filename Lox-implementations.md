@@ -40,7 +40,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Elixir:** [guilhermeleobas/elox](https://github.com/guilhermeleobas/elox)
 * **Erlang:** [colefichter/lox](https://github.com/colefichter/lox)
 * **F#:** [jmonasterio/flox_sharp_interpreter](https://github.com/jmonasterio/flox_sharp_interpreter)
-* **Free Pascal:** [JulStrat/loxip](https://github.com/JulStrat/loxip) (interpreter incomplete)
+* **Free Pascal:** [JulStrat/loxip](https://github.com/JulStrat/loxip) (interpreter - work in progress)
 * **GDScript** [AlexAndDraw/GoldiLox](https://github.com/AlexAndDraw/GoldiLox)
 * **Go:** [paulja/glox](https://github.com/paulja/glox),
     [pravj/glox](https://github.com/pravj/glox),
