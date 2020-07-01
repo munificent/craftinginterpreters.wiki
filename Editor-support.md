@@ -4,3 +4,5 @@ This page lists available support for the Lox programming language in editors an
 
   * **Emacs**: [lox-mode](https://github.com/timmyjose-projects/lox-mode) - syntax highlighting, basic indentation, and ability to run Lox scripts.
 
+  * **Visual Studio Code** [Lox Language](https://marketplace.visualstudio.com/items?itemName=dberezin.lox-language) - syntax highlighting.
+
