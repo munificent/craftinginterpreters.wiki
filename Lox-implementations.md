@@ -36,6 +36,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [drewbanas/jloxcs](https://github.com/drewbanas/jloxcs),
     [drewbanas/cloxcs](https://github.com/drewbanas/cloxcs) (bytecode)
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox), [heimp/ceylox](https://github.com/heimp/ceylox)
+* **Clojure:** [ceronman/cloxure](https://github.com/ceronman/cloxure)
 * **Common Lisp:** [albertoeaf/cl-lox](https://github.com/AlbertoEAF/cl-lox)
 * **Crystal:** [rebeccabuckingham/crystal-craftinginterpreters](https://github.com/rebeccabuckingham/crystal-craftinginterpreters), [sauer2/crystalline-lox](https://github.com/sauer2/crystalline-lox)
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
