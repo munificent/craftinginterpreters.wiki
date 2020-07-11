@@ -95,7 +95,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [toyboot4e/loxrs](https://github.com/toyboot4e/loxrs) (interpreter),
     [jonnyboyC/spacelox](https://github.com/jonnyboyC/spacelox),
     [jeschkies/lox-rs](https://github.com/jeschkies/lox-rs) (interpreter),
-    [darksecond/lox](https://github.com/darksecond/lox) (bytecode)
+    [darksecond/lox](https://github.com/darksecond/lox) (bytecode),
+    [sasurau4/lox-rust](https://github.com/sasurau4/lox-rust) (interpreter)
 * **Scala:** [bencwallace/slox](https://github.com/bencwallace/slox)
 * **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
 * **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
