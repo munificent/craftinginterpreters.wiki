@@ -34,7 +34,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [LoxScript](https://github.com/ZaneDubya/LoxScript),
     [mrahhal/CSharpLox](https://github.com/mrahhal/CSharpLox),
     [drewbanas/jloxcs](https://github.com/drewbanas/jloxcs),
-    [drewbanas/cloxcs](https://github.com/drewbanas/cloxcs) (bytecode)
+    [drewbanas/cloxcs](https://github.com/drewbanas/cloxcs) (bytecode),
+    [SirCxyrtyx/cslox](https://github.com/SirCxyrtyx/cslox)
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox), [heimp/ceylox](https://github.com/heimp/ceylox)
 * **Clojure:** [ceronman/cloxure](https://github.com/ceronman/cloxure)
 * **Common Lisp:** [albertoeaf/cl-lox](https://github.com/AlbertoEAF/cl-lox)
