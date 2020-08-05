@@ -69,7 +69,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [perlun/jlox](https://github.com/perlun/jlox) (incomplete)
 * **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js), [davidhfriedman/jslox](https://github.com/davidhfriedman/jslox), [danman113/YALI.js](https://github.com/danman113/YALI.js)
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
-* **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [nc-x/crafty](https://github.com/nc-x/crafty)
+* **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [nc-x/crafty](https://github.com/nc-x/crafty), [nocturn9x/japl](https://github.com/nocturn9x/japl]
 * **OCaml:** [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon), [samarthkishor/ocamlox](https://github.com/samarthkishor/crafting-interpreters) (interpreter)
 * **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
 * **PHP:** [minirop/plox](https://github.com/minirop/plox)
@@ -80,7 +80,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [kathleenbanawa/pylox](https://github.com/kathleenbanawa/pylox), 
     [kinshukk/pyterpreter](https://github.com/kinshukk/pyterpreter),
     [nwxnk/plox](https://github.com/nwxnk/plox),
-    [BolunThompson/pylox](https://github.com/BolunThompson/PyLox)
+    [BolunThompson/pylox](https://github.com/BolunThompson/PyLox), [nocturn9x/japl](https://github.com/nocturn9x/japl)
 * **Ruby:** [ArminKleinert/SlowLox](https://github.com/ArminKleinert/SlowLox),
     [perlun/cslox](https://github.com/perlun/cslox/blob/master/scripts/generate_ast_classes.rb) (Ruby conversion of the AstGenerator Java class from jlox)
 * **Rust:** [rodaine/rlox](https://github.com/rodaine/rlox),
