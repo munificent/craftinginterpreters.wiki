@@ -71,7 +71,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
 * **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [nc-x/crafty](https://github.com/nc-x/crafty), [nocturn9x/japl](https://github.com/nocturn9x/japl) (WIP) 
 * **OCaml:** [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon), [samarthkishor/ocamlox](https://github.com/samarthkishor/crafting-interpreters) (interpreter)
-* **perl:** [ccntrq/plox](https://github.com/ccntrq/plox)
+* **Perl:** [dnmfarrell/Perl-Lox](https://github.com/dnmfarrell/Perl-Lox) (interpreter), [ccntrq/plox](https://github.com/ccntrq/plox) (incomplete)
 * **PHP:** [minirop/plox](https://github.com/minirop/plox)
 * **Python:** [JHonaker/pylox](https://github.com/JHonaker/pylox),
     [selectnull/pylox](https://github.com/selectnull/pylox),
