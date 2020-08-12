@@ -98,8 +98,9 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [jeschkies/lox-rs](https://github.com/jeschkies/lox-rs) (interpreter),
     [darksecond/lox](https://github.com/darksecond/lox) (bytecode),
     [sasurau4/lox-rust](https://github.com/sasurau4/lox-rust) (interpreter),
-    [radogost/rlox](https://github.com/radogost/rlox) (interpreter)
-    [trevarj/roxt](https://github.com/trevarj/roxt) (interpreter/bytecode)
+    [radogost/rlox](https://github.com/radogost/rlox) (interpreter),
+    [trevarj/roxt](https://github.com/trevarj/roxt) (interpreter/bytecode),
+    [rctcwyvrn/rlox](https://github.com/rctcwyvrn/rlox) (bytecode)
 * **Scala:** [bencwallace/slox](https://github.com/bencwallace/slox)
 * **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
 * **Swift:** [alexito4/slox](https://github.com/alexito4/slox),
