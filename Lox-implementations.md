@@ -69,7 +69,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [perlun/jlox](https://github.com/perlun/jlox) (incomplete)
 * **JavaScript:** [brandly/lox.js](https://github.com/brandly/lox.js), [davidhfriedman/jslox](https://github.com/davidhfriedman/jslox), [danman113/YALI.js](https://github.com/danman113/YALI.js)
 * **Lua:** [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
-* **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [nc-x/crafty](https://github.com/nc-x/crafty), [nocturn9x/japl](https://github.com/nocturn9x/japl) (WIP) 
+* **Nim:** [cabhishek/nimlox](https://github.com/cabhishek/nimlox), [nc-x/crafty](https://github.com/nc-x/crafty), [nocturn9x/japl](https://github.com/nocturn9x/japl) (bytecode)
 * **OCaml:** [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon), [samarthkishor/ocamlox](https://github.com/samarthkishor/crafting-interpreters) (interpreter)
 * **Perl:** [dnmfarrell/Perl-Lox](https://github.com/dnmfarrell/Perl-Lox) (interpreter), [ccntrq/plox](https://github.com/ccntrq/plox) (incomplete)
 * **PHP:** [minirop/plox](https://github.com/minirop/plox)
