@@ -21,7 +21,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [Sharparam/klox](https://github.com/Sharparam/klox), 
     [mhashim6/klox](https://github.com/mhashim6/klox),
     [fangerm/klox](https://github.com/fangerm/klox),
-    [felipesabino/lox-kotlin](https://github.com/felipesabino/lox-kotlin)
+    [felipesabino/lox-kotlin](https://github.com/felipesabino/lox-kotlin),
+    [itskola/lox-kotlin](https://github.com/itskola/lox-kotlin)
 * **C#:** [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp),
     [tslater2006/Gravlox](https://github.com/tslater2006/Gravlox),
     [shasta9/nlox](https://github.com/shasta9/nlox),
