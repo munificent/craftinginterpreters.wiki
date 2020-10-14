@@ -86,7 +86,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [nocturn9x/japl](https://github.com/nocturn9x/japl),
     [RoelAdriaans/yaplox](https://github.com/RoelAdriaans/yaplox)
 * **Ruby:** [ArminKleinert/SlowLox](https://github.com/ArminKleinert/SlowLox),
-    [perlun/cslox](https://github.com/perlun/cslox/blob/master/scripts/generate_ast_classes.rb) (Ruby conversion of the AstGenerator Java class from jlox)
+    [perlun/cslox](https://github.com/perlun/cslox/blob/master/scripts/generate_ast_classes.rb) (Ruby conversion of the AstGenerator Java class from jlox),
+    [LevitatingBusinessMan/rulox](https://github.com/LevitatingBusinessMan/rulox) (interpreter)
 * **Rust:** [rodaine/rlox](https://github.com/rodaine/rlox),
     [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr),
     [mariosangiorgio/rulox](https://github.com/mariosangiorgio/rulox),
