@@ -39,7 +39,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [drewbanas/jloxcs](https://github.com/drewbanas/jloxcs),
     [drewbanas/cloxcs](https://github.com/drewbanas/cloxcs) (bytecode),
     [SirCxyrtyx/cslox](https://github.com/SirCxyrtyx/cslox),
-    [collenirwin/Loxish](https://github.com/collenirwin/Loxish)
+    [collenirwin/Loxish](https://github.com/collenirwin/Loxish),
+    [perlang-org/perlang](https://github.com/perlang-org/perlang) (Lox-based language with (inferred and explicit) static typing support. Web page is at https://perlang.org)
 * **Ceylon:** [leomindez/celox](https://github.com/leomindez/celox), [heimp/ceylox](https://github.com/heimp/ceylox)
 * **Clojure:** [ceronman/cloxure](https://github.com/ceronman/cloxure)
 * **Common Lisp:** [albertoeaf/cl-lox](https://github.com/AlbertoEAF/cl-lox)
