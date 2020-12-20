@@ -111,7 +111,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [radogost/rlox](https://github.com/radogost/rlox) (interpreter),
     [trevarj/roxt](https://github.com/trevarj/roxt) (interpreter/bytecode),
     [rctcwyvrn/rlox](https://github.com/rctcwyvrn/rlox) (bytecode),
-    [nt591/lox-rust](https://github.com/nt591/lox-rust) (bytecode)
+    [nt591/lox-rust](https://github.com/nt591/lox-rust) (bytecode),
+    [brightly-salty/rox](https://github.com/brightly-salty/rox/tree/master) (interpreter)
 * **Scala:** [bencwallace/slox](https://github.com/bencwallace/slox)
 * **Scheme:** [harryposner/schlox](https://github.com/harryposner/schlox)
 * **SPARK:** [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
