@@ -22,7 +22,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [GraydenH/klox](https://github.com/GraydenH/klox),
     [Sharparam/klox](https://github.com/Sharparam/klox), 
     [mhashim6/klox](https://github.com/mhashim6/klox),
-    [fangerm/klox](https://github.com/fangerm/klox),
+    [anellie/klox](https://github.com/anellie/klox),
     [felipesabino/lox-kotlin](https://github.com/felipesabino/lox-kotlin),
     [itskola/lox-kotlin](https://github.com/itskola/lox-kotlin)
 * **C#:** [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp),
@@ -101,7 +101,7 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [silmeth/yarli](https://github.com/silmeth/yarli),
     [AaronStGeorge/cat-lox](https://github.com/AaronStGeorge/cat-lox),
     [mayhewj/lox](https://github.com/mayhewj/lox),
-    [fangerm/cloxrs](https://github.com/fangerm/cloxrs),
+    [anellie/cloxrs](https://github.com/anellie/cloxrs) (bytecode),
     [yanchith/relox](https://github.com/yanchith/relox),
     [toyboot4e/loxrs](https://github.com/toyboot4e/loxrs) (interpreter),
     [jonnyboyC/spacelox](https://github.com/jonnyboyC/spacelox),
