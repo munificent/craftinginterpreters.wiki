@@ -16,7 +16,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
     [codingpotato/Lox-modern-cpp](https://github.com/codingpotato/Lox-modern-cpp) (bytecode),
     [aakshintala/cpplox](https://github.com/aakshintala/cpplox) (Interpreter only in C++17 with Variants instead of visitor),
     [TobiPristupin/lox](https://github.com/TobiPristupin/lox) (Interpreter + some extra features),
-    [calebkoy/cplox](https://github.com/calebkoy/cplox) (source-to-bytecode compiler and interpreter, without native functions)
+    [calebkoy/cplox](https://github.com/calebkoy/cplox) (source-to-bytecode compiler and interpreter, without native functions),
+    [the-lambda-way/CppLox](https://github.com/the-lambda-way/CppLox) (interpreter)
 * **Kotlin:** 
     [DichotoMe/klox](https://github.com/DichotoMe/KLox-language)
     [GraydenH/klox](https://github.com/GraydenH/klox),
