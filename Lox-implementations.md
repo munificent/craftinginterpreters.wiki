@@ -50,7 +50,8 @@ Some brave readers are implementing Lox (or variants thereof) and are making the
 * **D:** [lmbarros/Deelox](https://github.com/lmbarros/Deelox)
 * **Dart:** [rkirsling/dlox](https://github.com/rkirsling/dlox), [sma/lox](https://github.com/sma/lox), [adeys/dlox](https://github.com/adeys/dlox)
 * **Dictu** [Jason2605/Dulox](https://github.com/Jason2605/Dulox)
-* **Elixir:** [guilhermeleobas/elox](https://github.com/guilhermeleobas/elox)
+* **Elixir:** [guilhermeleobas/elox](https://github.com/guilhermeleobas/elox),
+    [shritesh/ex_lox](https://github.com/shritesh/ex_lox)
 * **Erlang:** [colefichter/lox](https://github.com/colefichter/lox)
 * **F#:** [jmonasterio/flox_sharp_interpreter](https://github.com/jmonasterio/flox_sharp_interpreter)
 * **Free Pascal:** [JulStrat/loxip](https://github.com/JulStrat/loxip) (interpreter - work in progress)
