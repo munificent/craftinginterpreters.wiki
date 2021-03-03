@@ -252,6 +252,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # TypeScript
 
+* [zlliang/tslox](https://github.com/zlliang/tslox) (interpreter)
 * [berkio3x/ferrous](https://github.com/berkio3x/ferrous) (interpreter)
 * [jeroenptrs/tslox](https://github.com/jeroenptrs/tslox)
 * [quantomistro/lox.ts](https://github.com/quantomistro/lox.ts)
