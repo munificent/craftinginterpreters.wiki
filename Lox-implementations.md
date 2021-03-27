@@ -255,8 +255,11 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 * [alexito4/slox](https://github.com/alexito4/slox)
 * [eirikvaa/slox](https://github.com/eirikvaa/slox)
+* [danielctull/slox](https://github.com/danielctull/lox)
 * [hashemi/bslox](https://github.com/hashemi/bslox) (bytecode)
 * [hashemi/slox](https://github.com/hashemi/slox)
+* [heckj/slox](https://github.com/heckj/slox)
+
 
 # TypeScript
 
