@@ -15,7 +15,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [Jason2605/Dictu](https://github.com/Jason2605/Dictu)
 * [KOREAN139/clox](https://github.com/KOREAN139/clox)
 * [nicdard/loxs](https://github.com/nicdard/loxs)
-* [PsiACE/emo](https://github.com/PsiACE/emo)
+* [moria-world/emo](https://github.com/moria-world/emo)
 * [tinwe6/loxi](https://github.com/tinwe6/loxi)
 * [valkarias/Prototype](https://github.com/valkarias/Prototype)
 * [victorgomes/loxvm](https://github.com/victorgomes/loxvm)
