@@ -21,6 +21,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [victorgomes/loxvm](https://github.com/victorgomes/loxvm)
 * [wy3/lox](https://github.com/wy3/lox)
 * [ImTouchk/CLox](https://github.com/ImTouchk/CLox)
+* [baioc/clox](https://github.com/baioc/clox) (bytecode)
 
 # C++
 
