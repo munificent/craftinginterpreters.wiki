@@ -240,6 +240,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [tdp2110/crafting-interpreters-rs](https://github.com/tdp2110/crafting-interpreters-rs) (interpreter/bytecode)
 * [trevarj/roxt](https://github.com/trevarj/roxt) (interpreter/bytecode)
 * [yanchith/relox](https://github.com/yanchith/relox)
+* [glella/lako](https://github.com/glella/lako)
 
 # Scala
 
