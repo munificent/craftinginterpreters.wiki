@@ -40,6 +40,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [the-lambda-way/CppLox](https://github.com/the-lambda-way/CppLox) (interpreter
 * [ThorNielsen/loxint](https://github.com/ThorNielsen/loxint)
 * [TobiPristupin/lox](https://github.com/TobiPristupin/lox) (Interpreter + some extra features)
+* [Krim-Lang/Krim](https://github.com/Krim-Lang/Krim) (Interpreter)
 
 # C#
 
