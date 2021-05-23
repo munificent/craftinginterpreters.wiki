@@ -137,7 +137,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # Haxe
 
-[wartman/HxLox](https://github.com/wartman/HxLox)
+* [wartman/HxLox](https://github.com/wartman/HxLox)
 
 # Java
 
