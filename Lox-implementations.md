@@ -36,7 +36,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [pkusensei/clox](https://github.com/pkusensei/clox) (bytecode)
 * [rkirsling/cclox](https://github.com/rkirsling/cclox)
 * [spraza/lox-cpp](https://github.com/spraza/lox-cpp)
-* [the-lambda-way/CppLox](https://github.com/the-lambda-way/CppLox) (interpreter
+* [the-lambda-way/CppLox](https://github.com/the-lambda-way/CppLox) (interpreter)
 * [ThorNielsen/loxint](https://github.com/ThorNielsen/loxint)
 * [TobiPristupin/lox](https://github.com/TobiPristupin/lox) (Interpreter + some extra features)
 
