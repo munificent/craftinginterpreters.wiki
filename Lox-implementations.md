@@ -129,6 +129,10 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [paulja/glox](https://github.com/paulja/glox)
 * [pravj/glox](https://github.com/pravj/glox)
 
+# Hack
+
+* [kvkenyon/hack-lox](https://github.com/kvkenyon/hack-lox)
+
 # Haskell
 
 * [ccntrq/loxomotive](https://github.com/ccntrq/loxomotive)
