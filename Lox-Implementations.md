@@ -164,6 +164,10 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [danman113/YALI.js](https://github.com/danman113/YALI.js)
 * [davidhfriedman/jslox](https://github.com/davidhfriedman/jslox)
 
+# Julia
+
+* [GitLab:Natrium729/lox.jl](https://gitlab.com/Natrium729/lox.jl) (interpreter)
+
 # Kotlin
 
 * [anellie/klox](https://github.com/anellie/klox),
