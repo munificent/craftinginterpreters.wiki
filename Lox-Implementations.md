@@ -251,6 +251,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [trevarj/roxt](https://github.com/trevarj/roxt) (interpreter/bytecode)
 * [yanchith/relox](https://github.com/yanchith/relox)
 * [glella/lako](https://github.com/glella/lako)
+* [ceronman/loxido](https://github.com/ceronman/loxido) (bytecode)
 
 # Scala
 
