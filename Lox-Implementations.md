@@ -5,6 +5,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 # Lox
 
 * [benhoyt/loxlox](https://github.com/benhoyt/loxlox) ([article](https://benhoyt.com/writings/loxlox/))
+* [mtso/lox](https://github.com/mtso/lox)
 
 # C
 
@@ -282,6 +283,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [berkio3x/ferrous](https://github.com/berkio3x/ferrous) (interpreter)
 * [jeroenptrs/tslox](https://github.com/jeroenptrs/tslox)
 * [quantomistro/lox.ts](https://github.com/quantomistro/lox.ts)
+* [mtso/lox](https://github.com/mtso/lox) (tree-walk interpreter)
 
 # Wren
 
