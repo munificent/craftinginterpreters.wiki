@@ -275,6 +275,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [hashemi/bslox](https://github.com/hashemi/bslox) (bytecode)
 * [hashemi/slox](https://github.com/hashemi/slox)
 * [heckj/slox](https://github.com/heckj/slox)
+* [SwampThingTom/swift-lox](https://github.com/SwampThingTom/swift-lox)
 
 
 # TypeScript
