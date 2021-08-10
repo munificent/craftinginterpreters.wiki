@@ -231,6 +231,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 # Rust
 
 * [AaronStGeorge/cat-lox](https://github.com/AaronStGeorge/cat-lox)
+* [adambiltcliffe/rlox](https://github.com/adambiltcliffe/rlox) (bytecode)
 * [alisww/lax](https://github.com/alisww/lax)
 * [anellie/cloxrs](https://github.com/anellie/cloxrs) (bytecode)
 * [brightly-salty/rox](https://github.com/brightly-salty/rox/tree/master) (interpreter)
