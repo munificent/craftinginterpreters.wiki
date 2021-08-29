@@ -42,6 +42,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [the-lambda-way/CppLox](https://github.com/the-lambda-way/CppLox) (interpreter)
 * [ThorNielsen/loxint](https://github.com/ThorNielsen/loxint)
 * [TobiPristupin/lox](https://github.com/TobiPristupin/lox) (Interpreter + some extra features)
+* [veera-sivarajan/lang0](https://github.com/veera-sivarajan/lang0) (Interpreter with Lists and Lambdas)
 
 # C#
 
