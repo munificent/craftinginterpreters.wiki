@@ -289,6 +289,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [jeroenptrs/tslox](https://github.com/jeroenptrs/tslox)
 * [quantomistro/lox.ts](https://github.com/quantomistro/lox.ts)
 * [mtso/lox](https://github.com/mtso/lox) (tree-walk interpreter)
+* [golergka/ts-lox](https://github.com/golergka/ts-lox) (tree-walk interpreter)
 
 # Wren
 
