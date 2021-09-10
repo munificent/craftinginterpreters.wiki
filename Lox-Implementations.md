@@ -240,6 +240,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [anellie/cloxrs](https://github.com/anellie/cloxrs) (bytecode)
 * [brightly-salty/rox](https://github.com/brightly-salty/rox/tree/master) (interpreter)
 * [darksecond/lox](https://github.com/darksecond/lox) (bytecode)
+* [Harmful-Alchemist/rilox](https://github.com/Harmful-Alchemist/rilox) (interpreter)
 * [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr)
 * [jeschkies/lox-rs](https://github.com/jeschkies/lox-rs) (interpreter)
 * [jonnyboyC/spacelox](https://github.com/jonnyboyC/spacelox)
