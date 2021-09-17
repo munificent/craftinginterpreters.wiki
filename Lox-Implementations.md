@@ -157,11 +157,11 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [Geert-Guldentops/jlox](https://github.com/geertguldentops/jlox)
 * [JasperDre/JLox](https://github.com/JasperDre/Scripting-language-interpreter)
 * [jbduncan/jlox](https://github.com/jbduncan/jlox)
+* [lucaspolo/jlox](https://github.com/lucaspolo/jlox)
 * [nicdard/loxs](https://github.com/nicdard/loxs) 
 * [perlun/jlox](https://github.com/perlun/jlox) (incomplete)
 * [SayedHajaj/DrawLang](https://github.com/sayedhajaj/Drawlang) ([article](https://sayedhajaj.com/posts/announcing%20draw%20lang))
 * [vighneshq/jlox](https://github.com/vighneshq/jlox)
-* [lucaspolo/jlox](https://github.com/lucaspolo/jlox)
 
 # JavaScript
 
