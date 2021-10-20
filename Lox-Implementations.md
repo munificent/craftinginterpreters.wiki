@@ -186,6 +186,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [pin3da/CraftingInterpreters](https://github.com/pin3da/CraftingInterpreters) (interpreter)
 * [Sharparam/klox](https://github.com/Sharparam/klox), 
 * [HallofFamer/ktlox](https://github.com/HallofFamer/KtLox),
+* [mrjameshamilton/klox](https://github.com/mrjameshamilton/klox) (A Kotlin implementation of lox with a JVM backend built using ProGuardCORE)
 
 
 # Lua
