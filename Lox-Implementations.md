@@ -170,7 +170,6 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [brandly/lox.js](https://github.com/brandly/lox.js)
 * [danman113/YALI.js](https://github.com/danman113/YALI.js)
 * [davidhfriedman/jslox](https://github.com/davidhfriedman/jslox)
-* [aadonkeyz/jslox](https://github.com/aadonkeyz/jslox)
 
 # Julia
 
@@ -301,6 +300,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [mtso/lox](https://github.com/mtso/lox) (tree-walk interpreter)
 * [golergka/ts-lox](https://github.com/golergka/ts-lox) (tree-walk interpreter)
 * [williamsk91/tslox](https://github.com/williamsk91/tslox) (interpreter)
+* [aadonkeyz/jslox](https://github.com/aadonkeyz/jslox) (web playground)
 
 
 # Wren
