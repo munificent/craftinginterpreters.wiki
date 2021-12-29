@@ -136,7 +136,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [paulja/glox](https://github.com/paulja/glox)
 * [pravj/glox](https://github.com/pravj/glox)
 * [Roderland/glox](https://github.com/Roderland/glox) (Interpreter)
-* [Shri333/golox](https://github.com/Shri333/golox) (interpreter - work in progress)
+* [Shri333/golox](https://github.com/Shri333/golox) (interpreter)
 
 # Hack
 
