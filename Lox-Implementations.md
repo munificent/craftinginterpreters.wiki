@@ -117,6 +117,10 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 * [colefichter/lox](https://github.com/colefichter/lox)
 
+# Fortran
+
+* [awvwgk/flox](https://github.com/awvwgk/flox) (interpreter)
+
 # F#
 
 * [jmonasterio/flox_sharp_interpreter](https://github.com/jmonasterio/flox_sharp_interpreter)
