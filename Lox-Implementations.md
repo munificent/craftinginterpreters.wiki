@@ -278,6 +278,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [yanchith/relox](https://github.com/yanchith/relox)
 * [glella/lako](https://github.com/glella/lako)
 * [ceronman/loxido](https://github.com/ceronman/loxido) (bytecode)
+* [rami3l/dolores](https://github.com/rami3l/dolores) (interpreter)
 
 # Scala
 
