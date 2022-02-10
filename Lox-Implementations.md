@@ -267,6 +267,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [LevitatingBusinessMan/Loxidation](https://github.com/LevitatingBusinessMan/Loxidation) (bytecode)
 * [mariosangiorgio/rulox](https://github.com/mariosangiorgio/rulox)
 * [mayhewj/lox](https://github.com/mayhewj/lox)
+* [mchlrhw/loxide](https://github.com/mchlrhw/loxide) (interpreter)
 * [nt591/lox-rust](https://github.com/nt591/lox-rust) (bytecode)
 * [radogost/rlox](https://github.com/radogost/rlox) (interpreter)
 * [rctcwyvrn/rlox](https://github.com/rctcwyvrn/rlox) (bytecode)
