@@ -316,6 +316,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [golergka/ts-lox](https://github.com/golergka/ts-lox) (tree-walk interpreter)
 * [williamsk91/tslox](https://github.com/williamsk91/tslox) (interpreter)
 * [aadonkeyz/jslox](https://github.com/aadonkeyz/jslox) (web playground)
+* [DavidTimms/loxdown](https://github.com/DavidTimms/loxdown) (interpreter with static type system and web playground)
 
 
 # Wren
