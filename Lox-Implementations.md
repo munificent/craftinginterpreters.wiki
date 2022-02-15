@@ -142,6 +142,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [pravj/glox](https://github.com/pravj/glox)
 * [Roderland/glox](https://github.com/Roderland/glox) (Interpreter)
 * [Shri333/golox](https://github.com/Shri333/golox) (interpreter)
+* [nanmu42/bluelox](https://github.com/nanmu42/bluelox) (and [an online playground in WASM](https://lox.nanmu.me/en/))
 
 # Hack
 
