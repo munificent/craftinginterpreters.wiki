@@ -184,6 +184,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 # Julia
 
 * [GitLab:Natrium729/lox.jl](https://gitlab.com/Natrium729/lox.jl) (interpreter)
+* [nathanleiby/jlox](https://github.com/nathanleiby/jlox) (interpreter)
 
 # Kotlin
 
@@ -332,3 +333,4 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [jmonasterio/zlox_zig_interpreter](https://github.com/jmonasterio/zlox_zig_interpreter)
 * [jwmerrill/zig-lox](https://github.com/jwmerrill/zig-lox/) (bytecode)
 * [raulgrell/zox](https://github.com/raulgrell/zox) (bytecode)
+* [nathanleiby/zlox](https://github.com/nathanleiby/zlox) (bytecode)
