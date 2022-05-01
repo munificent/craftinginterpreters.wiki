@@ -24,6 +24,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [wy3/lox](https://github.com/wy3/lox)
 * [ImTouchk/CLox](https://github.com/ImTouchk/CLox)
 * [baioc/clox](https://github.com/baioc/clox) (bytecode)
+* [chidiwilliams/clox](https://github.com/chidiwilliams/clox) (bytecode)
 
 # C++
 
@@ -144,6 +145,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [Roderland/glox](https://github.com/Roderland/glox) (Interpreter)
 * [Shri333/golox](https://github.com/Shri333/golox) (interpreter)
 * [nanmu42/bluelox](https://github.com/nanmu42/bluelox) (and [an online playground in WASM](https://lox.nanmu.me/en/))
+* [chidiwilliams/glox](https://github.com/chidiwilliams/glox)
 
 # Hack
 
@@ -322,7 +324,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [williamsk91/tslox](https://github.com/williamsk91/tslox) (interpreter)
 * [aadonkeyz/jslox](https://github.com/aadonkeyz/jslox) (web playground)
 * [DavidTimms/loxdown](https://github.com/DavidTimms/loxdown) (interpreter with static type system and web playground)
-
+* [chidiwilliams/loxjs](https://github.com/chidiwilliams/loxjs) (interpreter with web playground at [chidiwilliams/lox-playground](https://github.com/chidiwilliams/lox-playground))
 
 # Wren
 
