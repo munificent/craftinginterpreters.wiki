@@ -293,6 +293,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 # Scala
 
 * [bencwallace/slox](https://github.com/bencwallace/slox)
+* [grokking-vietnam/grox](https://github.com/grokking-vietnam/grox) (A functional, cross compiling Scala, ScalaJS interpreter)
 
 # Scheme
 
