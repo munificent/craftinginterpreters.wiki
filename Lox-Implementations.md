@@ -161,6 +161,10 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 * [wartman/HxLox](https://github.com/wartman/HxLox)
 
+# Inform 6
+
+* [GitLab:Natrium729/infolox](https://gitlab.com/Natrium729/infolox) (bytecode)
+
 # Java
 
 * [AmrDeveloper/Tank](https://github.com/AmrDeveloper/Tank) 
