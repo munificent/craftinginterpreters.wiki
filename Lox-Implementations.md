@@ -252,6 +252,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [ronsh909/pylox](https://github.com/ronsh909/Pylox-Interpreter) (interpreter)
 * [justnat3/pox](https://github.com/justnat3/pox)
 * [mulhod/pylox](https://github.com/mulhod/pylox)
+* [fxxf/pox](https://github.com/fxxf/pox)
 
 # Racket
 * [micahcantor/racket-lox](https://github.com/micahcantor/racket-lox)
