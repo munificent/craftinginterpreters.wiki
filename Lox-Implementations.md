@@ -27,7 +27,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [chidiwilliams/clox](https://github.com/chidiwilliams/clox) (bytecode)
 * [Roderland/clox](https://github.com/Roderland/clox) (bytecode)
 * [bayerf/Lox68k](https://github.com/bayerf42/Lox68k) (bytecode, complete, extended) Port to a [Motorola 68008 single board computer](https://www.kswichit.com/68008/68008.htm)
-* [HallofFamer/CLox](https://github.com/HallofFamer/CLox),
+* [HallofFamer/CLox](https://github.com/HallofFamer/CLox)
 
 # C++
 
