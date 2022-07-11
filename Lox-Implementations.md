@@ -251,7 +251,6 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [mjx/pylox](https://github.com/marcjourneux/pylox)
 * [moreati/pylox](https://github.com/moreati/pylox)
 * [nocturn9x/japl](https://github.com/nocturn9x/japl)
-* [nwxnk/plox](https://github.com/nwxnk/plox)
 * [RoelAdriaans/yaplox](https://github.com/RoelAdriaans/yaplox)
 * [selectnull/pylox](https://github.com/selectnull/pylox)
 * [ronsh909/pylox](https://github.com/ronsh909/Pylox-Interpreter) (interpreter)
