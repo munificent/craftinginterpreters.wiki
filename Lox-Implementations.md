@@ -299,6 +299,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [rami3l/dolores](https://github.com/rami3l/dolores) (interpreter)
 * [diegofreijo/rlox-vm](https://github.com/diegofreijo/rlox-vm) (bytecode)
 * [pdogr/lox-rs](https://github.com/pdogr/lox-rs) (interpreter)
+* [veera-sivarajan/bessy](https://github.com/veera-sivarajan/bessy) (bytecode with a playground)
 
 # Scala
 
