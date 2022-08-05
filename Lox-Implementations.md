@@ -261,6 +261,9 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 # Racket
 * [micahcantor/racket-lox](https://github.com/micahcantor/racket-lox)
 
+# ReScript
+* [amiralies/reslox](https://github.com/amiralies/reslox)
+
 # Ruby
 
 * [ArminKleinert/SlowLox](https://github.com/ArminKleinert/SlowLox),
