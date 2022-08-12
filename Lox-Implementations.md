@@ -184,6 +184,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [lucaspolo/jlox](https://github.com/lucaspolo/jlox)
 * [nicdard/loxs](https://github.com/nicdard/loxs) 
 * [perlun/jlox](https://github.com/perlun/jlox) (incomplete)
+* [protasm/jblox](https://github.com/protasm/jblox) (Java bytecode Lox compiler/interpreter)
 * [SayedHajaj/DrawLang](https://github.com/sayedhajaj/Drawlang) ([article](https://sayedhajaj.com/posts/announcing%20draw%20lang))
 * [vighneshq/jlox](https://github.com/vighneshq/jlox)
 * [Roderland/lox](https://github.com/Roderland/lox) (Interpreter)
