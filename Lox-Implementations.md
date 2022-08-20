@@ -153,6 +153,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [Shri333/golox](https://github.com/Shri333/golox) (interpreter)
 * [nanmu42/bluelox](https://github.com/nanmu42/bluelox) (and [an online playground in WASM](https://lox.nanmu.me/en/))
 * [chidiwilliams/glox](https://github.com/chidiwilliams/glox)
+* [rami3l/golox](https://github.com/rami3l/golox) (bytecode)
 
 # Hack
 
