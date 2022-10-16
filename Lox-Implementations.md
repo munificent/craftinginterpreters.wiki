@@ -302,6 +302,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [rodaine/rlox](https://github.com/rodaine/rlox)
 * [sasurau4/lox-rust](https://github.com/sasurau4/lox-rust) (interpreter)
 * [silmeth/yarli](https://github.com/silmeth/yarli)
+* [smbl64/lox](https://github.com/smbl64/lox) (interpreter)
 * [toyboot4e/loxrs](https://github.com/toyboot4e/loxrs) (interpreter)
 * [tdp2110/crafting-interpreters-rs](https://github.com/tdp2110/crafting-interpreters-rs) (interpreter/bytecode)
 * [trevarj/roxt](https://github.com/trevarj/roxt) (interpreter/bytecode)
