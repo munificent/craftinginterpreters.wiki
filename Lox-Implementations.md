@@ -109,6 +109,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [sma/lox](https://github.com/sma/lox)
 * [BertrandBev/dlox](https://github.com/BertrandBev/dlox) bytecode VM with a neat little [online playground](https://bertrandbev.github.io/dlox/)
 * [definev/dlox](https://github.com/definev/dlox)
+* [jackdreilly/jlox](https://github.com/jackdreilly/jlox)
 
 # Delphi
 
