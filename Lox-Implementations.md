@@ -313,6 +313,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [diegofreijo/rlox-vm](https://github.com/diegofreijo/rlox-vm) (bytecode)
 * [pdogr/lox-rs](https://github.com/pdogr/lox-rs) (interpreter)
 * [veera-sivarajan/bessy](https://github.com/veera-sivarajan/bessy) (bytecode with a playground)
+* [gaxx/rox](https://github.com/Kangaxx-0/rox) (bytecode with some implementation notes with simplified chinese translation)
 
 # Scala
 
