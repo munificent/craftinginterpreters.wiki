@@ -6,6 +6,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 * [benhoyt/loxlox](https://github.com/benhoyt/loxlox) ([article](https://benhoyt.com/writings/loxlox/))
 * [mtso/lox](https://github.com/mtso/lox)
+* [curist/lx](https://github.com/curist/lx)
 
 # C
 
