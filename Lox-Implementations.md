@@ -238,6 +238,10 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [samarthkishor/ocamlox](https://github.com/samarthkishor/crafting-interpreters) (interpreter)
 * [tjammer/olox](https://github.com/tjammer/olox)
 
+# Odin
+
+* [OrigamiDev-Pete/odinlox](https://github.com/OrigamiDev-Pete/odinLox) (bytecode)
+
 # Perl
 
 * [ccntrq/plox](https://github.com/ccntrq/plox) (incomplete)
