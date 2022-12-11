@@ -362,6 +362,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [DavidTimms/loxdown](https://github.com/DavidTimms/loxdown) (interpreter with static type system and web playground)
 * [chidiwilliams/loxjs](https://github.com/chidiwilliams/loxjs) (interpreter with web playground at [chidiwilliams/lox-playground](https://github.com/chidiwilliams/lox-playground))
 * [alexkowalenko/alox](https://github.com/alexkowalenko/alox) (interpreter)
+* [jhonnatangomes/tsrabbit](https://github.com/jhonnatangomes/tsrabbit) (interpreter)
 
 # Wren
 
