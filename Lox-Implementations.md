@@ -235,6 +235,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # OCaml
 
+* [blu-bird/bagol](https://github.com/blu-bird/bagol) (interpreter - work in progress)
 * [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon)
 * [samarthkishor/ocamlox](https://github.com/samarthkishor/crafting-interpreters) (interpreter)
 * [tjammer/olox](https://github.com/tjammer/olox)
