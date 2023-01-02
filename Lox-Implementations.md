@@ -21,6 +21,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [nicdard/loxs](https://github.com/nicdard/loxs)
 * [moria-world/emo](https://github.com/moria-world/emo)
 * [tinwe6/loxi](https://github.com/tinwe6/loxi)
+* [tung/clox](https://github.com/tung/clox) (bytecode VM with computed gotos + extra language features, [article](https://tung.github.io/posts/my-workflow-for-following-crafting-interpreters/))
 * [victorgomes/loxvm](https://github.com/victorgomes/loxvm)
 * [wy3/lox](https://github.com/wy3/lox)
 * [ImTouchk/CLox](https://github.com/ImTouchk/CLox)
