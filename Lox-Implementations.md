@@ -267,6 +267,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [kinshukk/pyterpreter](https://github.com/kinshukk/pyterpreter)
 * [mjx/pylox](https://github.com/marcjourneux/pylox)
 * [moreati/pylox](https://github.com/moreati/pylox)
+* [MtScience/PyLox](https://github.com/MtScience/PyLox) (interpreter, plus two new operators and a set of native functions)
 * [nocturn9x/japl](https://github.com/nocturn9x/japl)
 * [RoelAdriaans/yaplox](https://github.com/RoelAdriaans/yaplox)
 * [selectnull/pylox](https://github.com/selectnull/pylox)
