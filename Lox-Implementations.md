@@ -52,6 +52,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [ThorNielsen/loxint](https://github.com/ThorNielsen/loxint)
 * [TobiPristupin/lox](https://github.com/TobiPristupin/lox) (Interpreter + some extra features)
 * [veera-sivarajan/lang0](https://github.com/veera-sivarajan/lang0) (Interpreter with Lists and Lambdas)
+* [Vilbedawg/jlox-cpp](https://github.com/vilbedawg/jlox-cpp) (Tree-walk interpreter with lists)
 * [asakidaisuke/levi](https://github.com/asakidaisuke/levi)
 * [chwwhc/Surpher](https://github.com/chwwhc/Surpher) (tree-walk interpreter in C++17)
 * [uvxwx/lox1](https://github.com/uvxwx/lox1)
