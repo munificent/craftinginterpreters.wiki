@@ -330,6 +330,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [veera-sivarajan/bessy](https://github.com/veera-sivarajan/bessy) (bytecode with a playground)
 * [gaxx/rox](https://github.com/Kangaxx-0/rox) (bytecode with some implementation notes with simplified chinese translation)
 * [mideb/loxjit](https://github.com/miDeb/loxjit) (a simple JIT compiler for x64 using inline caches)
+* [tseeker/rust-crafting-interpreters-part-1](https://github.com/tseeker/rust-crafting-interpreters-part-1) (interpreter)
 
 # Scala
 
