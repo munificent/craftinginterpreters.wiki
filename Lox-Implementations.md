@@ -7,6 +7,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [benhoyt/loxlox](https://github.com/benhoyt/loxlox) ([article](https://benhoyt.com/writings/loxlox/))
 * [mtso/lox](https://github.com/mtso/lox)
 * [curist/lx](https://github.com/curist/lx)
+* [mrjameshamilton/loxlox](https://github.com/mrjameshamilton/loxlox)
 
 # C
 
@@ -200,6 +201,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [Leonardpepa/jlox](https://github.com/Leonardpepa/jlox)
 * [Return5/R5Jlox](https://github.com/return5/R5JLox)
 * [microsoftjava/java_lox](https://github.com/microsoftjava/java_lox)
+* [mrjameshamilton/jlox](https://github.com/mrjameshamilton/jlox) (An optimizing Lox compiler for the JVM using ProGuardCORE for Java bytecode generation)
 
 # JavaScript
 
