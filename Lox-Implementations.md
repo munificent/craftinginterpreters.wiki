@@ -336,6 +336,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [mideb/loxjit](https://github.com/miDeb/loxjit) (a simple JIT compiler for x64 using inline caches)
 * [tseeker/rust-crafting-interpreters-part-1](https://github.com/tseeker/rust-crafting-interpreters-part-1) (interpreter)
 * [michael-go/lox](https://github.com/michael-go/lox) (bytecode, under [rslox/](https://github.com/michael-go/lox/tree/main/rslox) folder)
+* [zackradisic/rust-vs-zig](https://github.com/zackradisic/rust-vs-zig) (bytecode)
 
 
 # Scala
@@ -390,3 +391,4 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [jwmerrill/zig-lox](https://github.com/jwmerrill/zig-lox/) (bytecode)
 * [raulgrell/zox](https://github.com/raulgrell/zox) (bytecode)
 * [nathanleiby/zlox](https://github.com/nathanleiby/zlox) (bytecode)
+* [zackradisic/rust-vs-zig](https://github.com/zackradisic/rust-vs-zig) (bytecode)
