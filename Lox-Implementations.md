@@ -380,6 +380,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [chidiwilliams/loxjs](https://github.com/chidiwilliams/loxjs) (interpreter with web playground at [chidiwilliams/lox-playground](https://github.com/chidiwilliams/lox-playground))
 * [alexkowalenko/alox](https://github.com/alexkowalenko/alox) (interpreter)
 * [jhonnatangomes/tsrabbit](https://github.com/jhonnatangomes/tsrabbit) (interpreter)
+* [defpis/tslox](https://github.com/defpis/tslox) (interpreter)
 
 # Wren
 
