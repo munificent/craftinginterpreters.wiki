@@ -270,6 +270,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [JHonaker/pylox](https://github.com/JHonaker/pylox)
 * [kathleenbanawa/pylox](https://github.com/kathleenbanawa/pylox)
 * [kinshukk/pyterpreter](https://github.com/kinshukk/pyterpreter)
+* [kris-gaudel/py-lox](https://github.com/kris-gaudel/py-lox) (interpreter)
 * [mjx/pylox](https://github.com/marcjourneux/pylox)
 * [moreati/pylox](https://github.com/moreati/pylox)
 * [MtScience/PyLox](https://github.com/MtScience/PyLox) (interpreter, plus two new operators and a set of native functions)
