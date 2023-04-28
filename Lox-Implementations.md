@@ -299,6 +299,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # Rust
 
+* [zhouxs1023/rslox](https://github.com/zhouxs1023/rslox) (bytecode)
 * [YangchenYe323/lox](https://github.com/YangchenYe323/lox)
 * [AaronStGeorge/cat-lox](https://github.com/AaronStGeorge/cat-lox)
 * [abesto/clox-rs](https://github.com/abesto/clox-rs/) (bytecode with a [playground](https://abesto.github.io/clox-rs/))
