@@ -305,7 +305,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [abesto/clox-rs](https://github.com/abesto/clox-rs/) (bytecode with a [playground](https://abesto.github.io/clox-rs/))
 * [abesto/jlox-rs](https://github.com/abesto/jlox-rs/) (interpreter with a [playground](https://abesto.github.io/jlox-rs/))
 * [adambiltcliffe/rlox](https://github.com/adambiltcliffe/rlox) (bytecode)
-* [ajeetdsouza/loxcraft](https://github.com/ajeetdsouza/loxcraft) (bytecode, language server, [online playground](https://ajeetdsouza.github.io/loxcraft/))
+* [ajeetdsouza/loxcraft](https://github.com/ajeetdsouza/loxcraft) (bytecode VM, REPL, language server, [online playground](https://ajeetdsouza.github.io/loxcraft/))
 * [alisww/lax](https://github.com/alisww/lax)
 * [anellie/cloxrs](https://github.com/anellie/cloxrs) (bytecode)
 * [brightly-salty/rox](https://github.com/brightly-salty/rox/tree/master) (interpreter)
