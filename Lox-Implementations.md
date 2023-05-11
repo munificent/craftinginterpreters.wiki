@@ -300,7 +300,6 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # Rust
 
-* [zhouxs1023/rslox](https://github.com/zhouxs1023/rslox) (bytecode)
 * [YangchenYe323/lox](https://github.com/YangchenYe323/lox)
 * [AaronStGeorge/cat-lox](https://github.com/AaronStGeorge/cat-lox)
 * [abesto/clox-rs](https://github.com/abesto/clox-rs/) (bytecode with a [playground](https://abesto.github.io/clox-rs/))
@@ -342,7 +341,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [tseeker/rust-crafting-interpreters-part-1](https://github.com/tseeker/rust-crafting-interpreters-part-1) (interpreter)
 * [michael-go/lox](https://github.com/michael-go/lox) (bytecode, under [rslox/](https://github.com/michael-go/lox/tree/main/rslox) folder)
 * [zackradisic/rust-vs-zig](https://github.com/zackradisic/rust-vs-zig) (bytecode)
-
+* [zhouxs1023/rslox](https://github.com/zhouxs1023/rslox) (bytecode)
 
 # Scala
 
