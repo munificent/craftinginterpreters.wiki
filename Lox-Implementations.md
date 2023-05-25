@@ -312,6 +312,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [darksecond/lox](https://github.com/darksecond/lox) (bytecode)
 * [Harmful-Alchemist/rilox](https://github.com/Harmful-Alchemist/rilox) (interpreter)
 * [HarveyHunt/loxr](https://github.com/HarveyHunt/loxr)
+* [jaredh159/rlox](https://github.com/jaredh159/rlox) (interpreter)
 * [jeschkies/lox-rs](https://github.com/jeschkies/lox-rs) (interpreter)
 * [jonnyboyC/spacelox](https://github.com/jonnyboyC/spacelox)
 * [Lapz/rox](https://github.com/Lapz/tox)
