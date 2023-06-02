@@ -243,6 +243,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # OCaml
 
+* [unfode/ocaml_lox](https://github.com/unfode/ocaml_lox)
 * [blu-bird/bagol](https://github.com/blu-bird/bagol) (interpreter - work in progress)
 * [ludwigpacifici/saumon](https://github.com/ludwigpacifici/saumon)
 * [samarthkishor/ocamlox](https://github.com/samarthkishor/crafting-interpreters) (interpreter)
