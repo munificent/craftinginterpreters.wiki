@@ -122,6 +122,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [bru32/PLOX](https://github.com/bru32/PLOX) (scanner)
 * [MarcelloMello/clox](https://github.com/marcelomelofreitas/lox) (bytecode)
 * [MarcelloMello/jlox](https://github.com/marcelomelofreitas/lox-pascal) (interpreter)
+* [derekdogg/Lox_Scanner](https://github.com/derekdogg/Lox_Scanner)
 
 # Dictu
 
