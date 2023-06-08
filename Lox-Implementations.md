@@ -33,6 +33,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [HallofFamer/CLox](https://github.com/HallofFamer/CLox)
 * [ravener/clox](https://github.com/ravener/clox)
 * [FrederikTobner/cellox](https://github.com/FrederikTobner/Cellox)
+* [woupiestek/clox](https://github.com/woupiestek/clox)
 
 # C++
 
@@ -346,6 +347,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [michael-go/lox](https://github.com/michael-go/lox) (bytecode, under [rslox/](https://github.com/michael-go/lox/tree/main/rslox) folder)
 * [zackradisic/rust-vs-zig](https://github.com/zackradisic/rust-vs-zig) (bytecode)
 * [zhouxs1023/rslox](https://github.com/zhouxs1023/rslox) (bytecode)
+* [woupiestek/rlox](https://github.com/woupiestek/rlox)
 
 # Scala
 
@@ -389,6 +391,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [alexkowalenko/alox](https://github.com/alexkowalenko/alox) (interpreter)
 * [jhonnatangomes/tsrabbit](https://github.com/jhonnatangomes/tsrabbit) (interpreter)
 * [defpis/tslox](https://github.com/defpis/tslox) (interpreter)
+* [woupiestek/tslox](https://github.com/woupiestek/tslox)
 
 # Wren
 
