@@ -391,7 +391,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [alexkowalenko/alox](https://github.com/alexkowalenko/alox) (interpreter)
 * [jhonnatangomes/tsrabbit](https://github.com/jhonnatangomes/tsrabbit) (interpreter)
 * [defpis/tslox](https://github.com/defpis/tslox) (interpreter)
-* [woupiestek/tslox](https://github.com/woupiestek/tslox)
+* [woupiestek/tslox](https://github.com/woupiestek/tslox) (both)
 
 # Wren
 
