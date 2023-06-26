@@ -350,6 +350,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [zackradisic/rust-vs-zig](https://github.com/zackradisic/rust-vs-zig) (bytecode)
 * [zhouxs1023/rslox](https://github.com/zhouxs1023/rslox) (bytecode)
 * [woupiestek/rlox](https://github.com/woupiestek/rlox)
+* [boranseckin/rocks](https://github.com/boranseckin/rocks) (interpreter)
 
 # Scala
 
