@@ -290,6 +290,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [brkp/pox](https://github.com/brkp/pox)
 * [ZhaoChuyang/plox](https://github.com/ZhaoChuyang/plox) (interpreter)
 * [ImAKappa/pylox](https://github.com/ImAKappa/pylox)
+* [BaLiKfromUA/pylox](https://github.com/BaLiKfromUA/pylox)
 
 # Racket
 * [micahcantor/racket-lox](https://github.com/micahcantor/racket-lox)
