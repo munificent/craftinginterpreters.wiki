@@ -34,6 +34,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [ravener/clox](https://github.com/ravener/clox)
 * [FrederikTobner/cellox](https://github.com/FrederikTobner/Cellox)
 * [woupiestek/clox](https://github.com/woupiestek/clox)
+* [vincepr/c_compiler](https://github.com/vincepr/c_compiler) (bytecode, extended, wasm [runs in browser](https://vincepr.github.io/c_compiler/))
 
 # C++
 
