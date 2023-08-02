@@ -354,6 +354,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [woupiestek/rlox](https://github.com/woupiestek/rlox)
 * [boranseckin/rocks](https://github.com/boranseckin/rocks) (interpreter)
 * [sagark4/rlox_ast_walk](https://github.com/sagark4/rlox_ast_walk) (interpreter)
+* [ryotsu/rox](https://github.com/ryotsu/rox) (bytecode, with a [web playground](https://ryotsu.github.io/rox/))
 
 # Scala
 
