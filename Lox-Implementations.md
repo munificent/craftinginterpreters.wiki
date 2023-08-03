@@ -330,6 +330,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [mchlrhw/loxide](https://github.com/mchlrhw/loxide) (interpreter)
 * [nt591/lox-rust](https://github.com/nt591/lox-rust) (bytecode)
 * [radogost/rlox](https://github.com/radogost/rlox) (interpreter)
+* [rafasumi/rustlox](https://github.com/rafasumi/rustlox) (interpreter)
 * [rctcwyvrn/rlox](https://github.com/rctcwyvrn/rlox) (bytecode)
 * [rodaine/rlox](https://github.com/rodaine/rlox)
 * [sasurau4/lox-rust](https://github.com/sasurau4/lox-rust) (interpreter)
