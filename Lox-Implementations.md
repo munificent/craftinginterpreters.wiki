@@ -36,6 +36,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [woupiestek/clox](https://github.com/woupiestek/clox)
 * [vincepr/c_compiler](https://github.com/vincepr/c_compiler) (bytecode, extended, wasm [runs in browser](https://vincepr.github.io/c_compiler/))
 * [xiaohuangren1001/lox-efi](https://github.com/xiaohuangren1001/lox-efi) (bytecode) Port to UEFI Firmware
+* [txloc1909/lox](https://github.com/txloc1909/lox) (bytecode vm in `clox/`)
 
 # C++
 
@@ -293,6 +294,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [ZhaoChuyang/plox](https://github.com/ZhaoChuyang/plox) (interpreter)
 * [ImAKappa/pylox](https://github.com/ImAKappa/pylox)
 * [BaLiKfromUA/pylox](https://github.com/BaLiKfromUA/pylox) (tree-walk interpreter)
+* [txloc1909/lox](https://github.com/txloc1909/lox) (tree-walk interpreter in `pylox/`)
 
 # Racket
 * [micahcantor/racket-lox](https://github.com/micahcantor/racket-lox)
