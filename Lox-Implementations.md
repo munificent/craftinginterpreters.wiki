@@ -246,6 +246,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [cabhishek/nimlox](https://github.com/cabhishek/nimlox)
 * [nc-x/crafty](https://github.com/nc-x/crafty)
 * [nocturn9x/japl](https://github.com/nocturn9x/japl) (bytecode)
+* [rockcavera/nim-nlox](https://github.com/rockcavera/nim-nlox)
 
 # OCaml
 
