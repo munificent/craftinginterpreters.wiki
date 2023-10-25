@@ -37,6 +37,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [vincepr/c_compiler](https://github.com/vincepr/c_compiler) (bytecode, extended, wasm [runs in browser](https://vincepr.github.io/c_compiler/))
 * [xiaohuangren1001/lox-efi](https://github.com/xiaohuangren1001/lox-efi) (bytecode) Port to UEFI Firmware
 * [txloc1909/lox](https://github.com/txloc1909/lox) (bytecode vm in `clox/`)
+* [molee1354/simscript](https://github.com/molee1354/simscript) (bytecode, extended)
 * [Natniif/clox](https://github.com/Natniif/clox)
 
 # C++
