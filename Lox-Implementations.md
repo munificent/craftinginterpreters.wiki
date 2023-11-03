@@ -162,6 +162,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [aliwalker/golox](https://github.com/aliwalker/golox)
 * [dabbertorres/golox](https://github.com/dabbertorres/golox)
 * [goropikari/golox](https://github.com/goropikari/golox) (interpreter)
+* [hutcho66/glox](https://github.com/hutcho66/glox) (interpreter with multiple additions)
 * [jfourkiotis/golox](https://github.com/jfourkiotis/golox)
 * [marcopacini/go-lox](https://github.com/marcopacini/go-lox)
 * [mohitranka/golox](https://github.com/mohitranka/golox)
