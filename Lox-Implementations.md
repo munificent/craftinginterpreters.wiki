@@ -48,7 +48,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [calebkoy/cplox](https://github.com/calebkoy/cplox) (source-to-bytecode compiler and interpreter, without native functions)
 * [chanryu/cloxx](https://github.com/chanryu/cloxx) (interpreter + mark-and-sweep garbage collector)
 * [codingpotato/Lox-modern-cpp](https://github.com/codingpotato/Lox-modern-cpp) (bytecode)
-* [DaanPosthuma/lox](https://github.com/DaanPosthuma/lox) (interpreter)
+* [DaanPosthuma/lox](https://github.com/DaanPosthuma/lox) (interpreter (using dynamic dispatch instead of visitor))
 * [flyingalex/cpp_lox](https://github.com/flyingalex/cpp_lox)(interpreter)
 * [hashemi/cloxpp](https://github.com/hashemi/cloxpp) (bytecode)
 * [Jeff-Mott-OR/cpplox](https://github.com/Jeff-Mott-OR/cpplox)
