@@ -302,6 +302,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [ImAKappa/pylox](https://github.com/ImAKappa/pylox)
 * [BaLiKfromUA/pylox](https://github.com/BaLiKfromUA/pylox) (tree-walk interpreter)
 * [txloc1909/lox](https://github.com/txloc1909/lox) (tree-walk interpreter in `pylox/`)
+* [acinis/losos](https://github.com/acinis/losos) (WIP)
 
 # Racket
 * [micahcantor/racket-lox](https://github.com/micahcantor/racket-lox)
