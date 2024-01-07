@@ -69,6 +69,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 # C#
 
 * [ByronMayne/LoxSharp](https://github.com/ByronMayne/LoxSharp)
+* [Captain-Quack/Lox](https://github.com/Captain-Quack/Lox)
 * [collenirwin/Loxish](https://github.com/collenirwin/Loxish)
 * [drewbanas/cloxcs](https://github.com/drewbanas/cloxcs) (bytecode)
 * [drewbanas/jloxcs](https://github.com/drewbanas/jloxcs)
