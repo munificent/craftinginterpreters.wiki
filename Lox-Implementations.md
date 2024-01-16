@@ -279,6 +279,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # Python
 
+* [ubermenchh/pylox](https://github.com/ubermenchh/pylox)
 * [FallenDeity/LoxInterpreter](https://github.com/FallenDeity/LoxInterpreter)  (inbuilt callables, new keywords, and lox native libraries)
 * [1Hibiki1/locks-py](https://github.com/1Hibiki1/locks-py)
 * [yashrathi-git/loxscript](https://github.com/yashrathi-git/loxscript)
