@@ -65,6 +65,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [chwwhc/Surpher](https://github.com/chwwhc/Surpher) (tree-walk interpreter in C++17)
 * [uvxwx/lox1](https://github.com/uvxwx/lox1)
 * [ecyk/cpplox](https://github.com/ecyk/cpplox) (tree-walk + bytecode)
+* [harishtpj/HPI](https://github.com/harishtpj/HPI) (Tree walking interpreter with online playground)
 
 # C#
 
