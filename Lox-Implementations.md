@@ -373,6 +373,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [boranseckin/rocks](https://github.com/boranseckin/rocks) (interpreter)
 * [sagark4/rlox_ast_walk](https://github.com/sagark4/rlox_ast_walk) (interpreter)
 * [ryotsu/rox](https://github.com/ryotsu/rox) (bytecode, with a [web playground](https://ryotsu.github.io/rox/))
+* [fabianbinna/lox-r](https://github.com/fabianbinna/lox-r) (interpreter)
 
 # Scala
 
