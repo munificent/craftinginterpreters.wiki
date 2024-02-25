@@ -269,6 +269,10 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 * [OrigamiDev-Pete/odinlox](https://github.com/OrigamiDev-Pete/odinLox) (bytecode)
 
+# Onyx
+
+* [Syuparn/onylox](https://github.com/Syuparn/onylox) (interpreter)
+
 # Perl
 
 * [ccntrq/plox](https://github.com/ccntrq/plox) (incomplete)
