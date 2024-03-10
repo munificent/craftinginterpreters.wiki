@@ -218,6 +218,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [Return5/R5Jlox](https://github.com/return5/R5JLox)
 * [microsoftjava/java_lox](https://github.com/microsoftjava/java_lox)
 * [mrjameshamilton/jlox](https://github.com/mrjameshamilton/jlox) (An optimizing Lox compiler for the JVM using ProGuardCORE for Java bytecode generation)
+* [AndreiMoraru123/jlox](https://github.com/AndreiMoraru123/jlox) (vanilla Lox on master + challenges solutions/attempts on feature branches)
 
 # JavaScript
 
