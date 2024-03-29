@@ -425,6 +425,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [defpis/tslox](https://github.com/defpis/tslox) (interpreter)
 * [woupiestek/tslox](https://github.com/woupiestek/tslox) (both)
 * [danvk/gravlax](https://github.com/danvk/gravlax) (interpreter with currency support)
+* [bpetermann/ts-lox](https://github.com/bpetermann/ts-lox) (interpreter)
 
 # Wren
 
