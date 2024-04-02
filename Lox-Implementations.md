@@ -67,6 +67,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [uvxwx/lox1](https://github.com/uvxwx/lox1)
 * [ecyk/cpplox](https://github.com/ecyk/cpplox) (tree-walk + bytecode)
 * [harishtpj/HPI](https://github.com/harishtpj/HPI) (Tree walking interpreter with online playground)
+* [TA-800/Loxpp](https://github.com/TA-800/Loxpp) (Tree-walk interpreter, support for classes coming soon)
 
 # C#
 
