@@ -11,7 +11,6 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # C
 
-* [ubermenchh/clox](https://github.com/ubermenchh/clox)
 * [zlliang/clox](https://github.com/zlliang/clox)
 * [CabooseLang/Caboose](https://github.com/CabooseLang/Caboose)
 * [calebschoepp/nqq](https://github.com/calebschoepp/nqq) ([article](https://calebschoepp.com/blog/2020/adding-a-list-data-type-to-lox/))
@@ -40,6 +39,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [txloc1909/lox](https://github.com/txloc1909/lox) (bytecode vm in `clox/`)
 * [molee1354/simscript](https://github.com/molee1354/simscript) (bytecode, extended)
 * [Natniif/clox](https://github.com/Natniif/clox)
+* [ubermenchh/clox](https://github.com/ubermenchh/clox)
 
 # C++
 
