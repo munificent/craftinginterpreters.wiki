@@ -128,6 +128,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [definev/dlox](https://github.com/definev/dlox)
 * [jackdreilly/jlox](https://github.com/jackdreilly/jlox)
 * [ChessMax/dox](https://github.com/ChessMax/dox)
+* [roboli/lox_dart)(https://github.com/roboli/lox_dart)
 
 # Delphi
 
@@ -427,6 +428,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [woupiestek/tslox](https://github.com/woupiestek/tslox) (both)
 * [danvk/gravlax](https://github.com/danvk/gravlax) (interpreter with currency support)
 * [bpetermann/ts-lox](https://github.com/bpetermann/ts-lox) (interpreter)
+* [roboli/lox-ts](https://github.com/roboli/lox-ts)
 
 # Wren
 
