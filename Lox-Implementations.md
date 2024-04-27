@@ -128,7 +128,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [definev/dlox](https://github.com/definev/dlox)
 * [jackdreilly/jlox](https://github.com/jackdreilly/jlox)
 * [ChessMax/dox](https://github.com/ChessMax/dox)
-* [roboli/lox_dart)(https://github.com/roboli/lox_dart)
+* [roboli/lox_dart](https://github.com/roboli/lox_dart)
 
 # Delphi
 
