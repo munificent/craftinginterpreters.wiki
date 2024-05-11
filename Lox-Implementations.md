@@ -112,6 +112,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # Crystal
 
+* [avrame/crylox](https://github.com/avrame/crylox)
 * [dorianmariefr/crlox](https://github.com/dorianmariefr/crlox)
 * [rebeccabuckingham/crystal-craftinginterpreters](https://github.com/rebeccabuckingham/crystal-craftinginterpreters)
 * [sauer2/crystalline-lox](https://github.com/sauer2/crystalline-lox)
