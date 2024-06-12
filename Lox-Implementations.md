@@ -40,6 +40,8 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [molee1354/simscript](https://github.com/molee1354/simscript) (bytecode, extended)
 * [Natniif/clox](https://github.com/Natniif/clox)
 * [ubermenchh/clox](https://github.com/ubermenchh/clox)
+* [AndreiMoraru123/clox](https://github.com/AndreiMoraru123/clox) (vanilla Lox on master + challenges solutions/attempts on feature branches)
+
 
 # C++
 
