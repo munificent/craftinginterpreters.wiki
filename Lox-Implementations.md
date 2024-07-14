@@ -338,6 +338,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [radanskoric/ruby_lox](https://github.com/radanskoric/ruby_lox) (Imitates Java code style and layout from the book to make it easier to follow along)
 
 # Rust
+* [hln33/rlox](https://github.com/hln33/rlox) (Tree-walk Interpreter)
 * [vortexofdoom/crafting-interpreters-rust](https://github.com/vortexofdoom/crafting-interpreters-rust)
 * [YangchenYe323/lox](https://github.com/YangchenYe323/lox)
 * [AaronStGeorge/cat-lox](https://github.com/AaronStGeorge/cat-lox)
