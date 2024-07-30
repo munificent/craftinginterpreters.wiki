@@ -343,6 +343,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [hln33/rlox](https://github.com/hln33/rlox) (Tree-walk Interpreter)
 * [vortexofdoom/crafting-interpreters-rust](https://github.com/vortexofdoom/crafting-interpreters-rust)
 * [YangchenYe323/lox](https://github.com/YangchenYe323/lox)
+* [aalhendi/loxiest](https://github.com/aalhendi/loxiest) (bytecode, clox parity)
 * [AaronStGeorge/cat-lox](https://github.com/AaronStGeorge/cat-lox)
 * [abesto/clox-rs](https://github.com/abesto/clox-rs/) (bytecode with a [playground](https://abesto.github.io/clox-rs/))
 * [abesto/jlox-rs](https://github.com/abesto/jlox-rs/) (interpreter with a [playground](https://abesto.github.io/jlox-rs/))
