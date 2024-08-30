@@ -111,6 +111,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 * [raghavio/clojox](https://github.com/raghavio/Clojox)
 * [ceronman/cloxure](https://github.com/ceronman/cloxure)
+* [narimiran/cljox](https://github.com/narimiran/cljox) (interpreter)
 
 # Common Lisp
 
