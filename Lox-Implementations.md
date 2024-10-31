@@ -297,6 +297,10 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 * [minirop/plox](https://github.com/minirop/plox)
 
+# PowerShell
+
+* [UnixY2k/PSLox](https://github.com/UnixY2K/PSLox) (interpreter)
+
 # Python
 * [ramtinJ95/rj-pylox](https://github.com/ramtinJ95/rj-pylox) (WIP)
 * [ubermenchh/pylox](https://github.com/ubermenchh/pylox)
