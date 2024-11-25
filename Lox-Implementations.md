@@ -9,6 +9,10 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [curist/lx](https://github.com/curist/lx)
 * [mrjameshamilton/loxlox](https://github.com/mrjameshamilton/loxlox)
 
+# C3
+
+* [worky68/c3lox](https://github.com/worky68/c3lox)
+
 # C
 
 * [zlliang/clox](https://github.com/zlliang/clox)
