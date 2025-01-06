@@ -353,6 +353,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [perlun/cslox](https://github.com/perlun/cslox/blob/master/scripts/generate_ast_classes.rb) (Ruby conversion of the AstGenerator Java class from jlox),
 * [Famished-tiger/loxxy](https://github.com/famished-tiger/loxxy) (Passes `jlox` test suite and executes `lox.lox` flawlessly)
 * [radanskoric/ruby_lox](https://github.com/radanskoric/ruby_lox) (Imitates Java code style and layout from the book to make it easier to follow along)
+* [mdesantis/rlox](https://github.com/mdesantis/rlox) (interpreter, passes `jlox` test suite)
 
 # Rust
 * [fampiyush/rlox](https://github.com/fampiyush/rlox) (Tree-walk Interpreter)
