@@ -206,7 +206,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [ccntrq/loxomotive](https://github.com/ccntrq/loxomotive)
 * [Thomas-Neill/hlox](https://github.com/Thomas-Neill/hlox)
 * [sudo97/hlox](https://github.com/sudo97/hlox) (tree-walk, no classes)
-
+* [0rphee/xolsh](https://github.com/0rphee/xolsh) (tree-walk)
 # Haxe
 
 * [wartman/HxLox](https://github.com/wartman/HxLox)
