@@ -411,6 +411,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [ryotsu/rox](https://github.com/ryotsu/rox) (bytecode, with a [web playground](https://ryotsu.github.io/rox/))
 * [fabianbinna/lox-r](https://github.com/fabianbinna/lox-r) (interpreter)
 * [WiHceeg/rilox](https://github.com/WiHceeg/rilox) (interpreter)
+* [hahn324/lox_treewalk](https://github.com/hahn324/lox_treewalk)
 
 # Scala
 
