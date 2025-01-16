@@ -273,6 +273,10 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 * [ryanplusplus/llox](https://github.com/ryanplusplus/llox)
 
+# MoonBit
+
+* [yj-qin/moonlox](https://github.com/yj-qin/moonlox) (bytecode)
+
 # Nim
 
 * [cabhishek/nimlox](https://github.com/cabhishek/nimlox)
