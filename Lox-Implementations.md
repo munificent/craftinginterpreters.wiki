@@ -345,6 +345,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [txloc1909/lox](https://github.com/txloc1909/lox) (tree-walk interpreter in `pylox/`)
 * [acinis/losos](https://github.com/acinis/losos) (WIP)
 * [HETHAT/LoxPy](https://github.com/HETHAT/LoxPy) (interpreter)
+* [SamuelValentini/pylox](https://github.com/SamuelValentini/pylox) (interpreter extended with fixed-size arrays) 
 
 # Racket
 * [micahcantor/racket-lox](https://github.com/micahcantor/racket-lox)
