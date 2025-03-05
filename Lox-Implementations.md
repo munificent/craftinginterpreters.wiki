@@ -467,6 +467,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [danvk/gravlax](https://github.com/danvk/gravlax) (interpreter with currency support)
 * [bpetermann/ts-lox](https://github.com/bpetermann/ts-lox) (interpreter)
 * [roboli/lox-ts](https://github.com/roboli/lox-ts)
+* [liangyuanruo/tslox](https://github.com/liangyuanruo/tslox)
 
 # Wren
 
