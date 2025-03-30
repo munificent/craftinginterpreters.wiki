@@ -346,6 +346,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [acinis/losos](https://github.com/acinis/losos) (WIP)
 * [HETHAT/LoxPy](https://github.com/HETHAT/LoxPy) (interpreter)
 * [SamuelValentini/pylox](https://github.com/SamuelValentini/pylox) (interpreter extended with fixed-size arrays) 
+* [ostin-r/pylox](https://github.com/ostin-r/pylox) (sans class inheritance, didn't do challenges at end of chapters)
 
 # Racket
 * [micahcantor/racket-lox](https://github.com/micahcantor/racket-lox)
