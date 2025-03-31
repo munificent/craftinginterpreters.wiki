@@ -487,3 +487,4 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [zackradisic/rust-vs-zig](https://github.com/zackradisic/rust-vs-zig) (bytecode)
 * [tusharhero/zlox](https://github.com/tusharhero/zlox)
 * [zlw/zlox](https://github.com/zlw/zlox) (bytecode)
+* [tushyagupta81/interpreter-zig](https://github.com/tushyagupta81/interpreter-zig)
