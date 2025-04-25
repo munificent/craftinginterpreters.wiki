@@ -423,6 +423,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [hahn324/lox_treewalk](https://github.com/hahn324/lox_treewalk)
 * [danieldidiobalsamo/lox_interpreter_rust](https://github.com/danieldidiobalsamo/lox_interpreter_rust) (tree-walk interpreter)
 * [WenzeJin/rlox](https://github.com/WenzeJin/rlox) (tree-walk interpreter, will support list and map)
+* [zhjngli/rustlox](https://github.com/zhjngli/rustlox) (tree-walk interpreter)
 
 # Scala
 
