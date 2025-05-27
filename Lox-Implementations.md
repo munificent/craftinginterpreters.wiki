@@ -439,6 +439,10 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 * [aeszter/lox-spark](https://github.com/aeszter/lox-spark)
 
+# Standard ML
+
+* [p-ouellette/sml-lox](https://github.com/p-ouellette/sml-lox)
+
 # Swift 
 
 * [alexito4/slox](https://github.com/alexito4/slox)
