@@ -46,7 +46,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [Natniif/clox](https://github.com/Natniif/clox)
 * [ubermenchh/clox](https://github.com/ubermenchh/clox)
 * [AndreiMoraru123/clox](https://github.com/AndreiMoraru123/clox) (vanilla Lox on master + challenges solutions/attempts on feature branches)
-* [jhmcaleely/clox-pico](https://github.com/jhmcaleely/clox-pico) clox ported to Pico Microcontrollers ([article](https://transmissionbegins.com/ToT/2025/01/09/pico-lox/)) with additional peek, poke & bitwise op support.
+* [jhmcaleely/clox-pico](https://github.com/jhmcaleely/clox-pico) clox ported to Pico Microcontrollers ([article](https://transmissionbegins.com/ToT/2025/01/09/pico-lox/)) with additional peek, poke & bitwise op support ([article](https://transmissionbegins.com/ToT/2025/06/13/customising-the-language-lox-for-the-pico/)).
 
 
 # C++
