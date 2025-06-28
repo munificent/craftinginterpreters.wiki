@@ -198,7 +198,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [chidiwilliams/glox](https://github.com/chidiwilliams/glox)
 * [rami3l/golox](https://github.com/rami3l/golox) (bytecode)
 * [michael-go/lox](https://github.com/michael-go/lox) (interpreter, under [golox/](https://github.com/michael-go/lox/tree/main/golox) folder)
-* [nickharrismcr/glox](https://github.com/nickharrismcr/glox) (bytecode with language extensions)
+* [nickharrismcr/glox](https://github.com/nickharrismcr/glox) (bytecode with extensive language additions and raylib-go integration)
 
 
 # Hack
