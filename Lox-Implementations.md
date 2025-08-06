@@ -15,7 +15,6 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # C
 
-* [paudsu01/clox](https://github.com/paudsu01/clox) (bytecode)
 * [zlliang/clox](https://github.com/zlliang/clox)
 * [CabooseLang/Caboose](https://github.com/CabooseLang/Caboose)
 * [calebschoepp/nqq](https://github.com/calebschoepp/nqq) ([article](https://calebschoepp.com/blog/2020/adding-a-list-data-type-to-lox/))
@@ -47,6 +46,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [ubermenchh/clox](https://github.com/ubermenchh/clox)
 * [AndreiMoraru123/clox](https://github.com/AndreiMoraru123/clox) (vanilla Lox on master + challenges solutions/attempts on feature branches)
 * [jhmcaleely/clox-pico](https://github.com/jhmcaleely/clox-pico) clox ported to Pico Microcontrollers ([article](https://transmissionbegins.com/ToT/2025/01/09/pico-lox/)) with additional peek, poke & bitwise op support ([article](https://transmissionbegins.com/ToT/2025/06/13/customising-the-language-lox-for-the-pico/)).
+* [paudsu01/clox](https://github.com/paudsu01/clox) (bytecode)
 
 
 # C++
