@@ -302,6 +302,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 # Odin
 
 * [OrigamiDev-Pete/odinlox](https://github.com/OrigamiDev-Pete/odinLox) (bytecode)
+* [Nrosa01/OdinLox](https://github.com/Nrosa01/OdinLox) (bytecode)
 
 # Onyx
 
