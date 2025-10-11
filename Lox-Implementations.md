@@ -487,6 +487,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [bpetermann/ts-lox](https://github.com/bpetermann/ts-lox) (interpreter)
 * [roboli/lox-ts](https://github.com/roboli/lox-ts)
 * [liangyuanruo/tslox](https://github.com/liangyuanruo/tslox) (interpreter)
+* [hussein-saad/tslox](https://github.com/hussein-saad/tslox) (tree-walk interpreter)
 
 # Wren
 
