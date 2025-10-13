@@ -324,7 +324,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [UnixY2k/PSLox](https://github.com/UnixY2K/PSLox) (interpreter)
 
 # Python
-* [ramtinJ95/rj-pylox](https://github.com/ramtinJ95/rj-pylox) (WIP)
+* [ramtinJ95/rj-pylox](https://github.com/ramtinJ95/rj-pylox) (Interpreter)
 * [ubermenchh/pylox](https://github.com/ubermenchh/pylox)
 * [FallenDeity/LoxInterpreter](https://github.com/FallenDeity/LoxInterpreter)  (inbuilt callables, new keywords, and lox native libraries)
 * [1Hibiki1/locks-py](https://github.com/1Hibiki1/locks-py)
