@@ -302,6 +302,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [samarthkishor/ocamlox](https://github.com/samarthkishor/crafting-interpreters) (interpreter)
 * [tjammer/olox](https://github.com/tjammer/olox)
 * [ldmnt/mlox](https://gitlab.com/ldmnt/crafting-interpreters) (interpreter)
+* [edzdez/ml-lox](https://github.com/edzdez/ml-lox)
 
 # Odin
 
