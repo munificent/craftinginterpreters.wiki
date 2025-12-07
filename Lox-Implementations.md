@@ -277,6 +277,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [mrjameshamilton/klox](https://github.com/mrjameshamilton/klox) (A Kotlin implementation of lox with a JVM backend built using ProGuardCORE)
 * [cybergrouch/klox](https://github.com/cybergrouch/klox)
 * [montreal91/RLC](https://github.com/montreal91/kind-kestrel/tree/dev/rlc) (WIP, Lox -> JVM bytecode compiler written from scratch)
+* [AymaneTech/klox](https://github.com/AymaneTech/klox) (Jlox part 1 of the book)
 
 # Lua
 
