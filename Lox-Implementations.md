@@ -376,6 +376,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [Famished-tiger/loxxy](https://github.com/famished-tiger/loxxy) (Passes `jlox` test suite and executes `lox.lox` flawlessly)
 * [radanskoric/ruby_lox](https://github.com/radanskoric/ruby_lox) (Imitates Java code style and layout from the book to make it easier to follow along)
 * [mdesantis/rlox](https://github.com/mdesantis/rlox) (interpreter, passes `jlox` test suite)
+* [barisozmen/ruby_on_lox](https://github.com/barisozmen/ruby_on_lox/) (jlox, implements each chapter in a discrete commit)
 
 # Rust
 * [fampiyush/rlox](https://github.com/fampiyush/rlox) (Tree-walk Interpreter)
