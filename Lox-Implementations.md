@@ -262,6 +262,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [GitLab:Natrium729/lox.jl](https://gitlab.com/Natrium729/lox.jl) (interpreter)
 * [nathanleiby/jlox](https://github.com/nathanleiby/jlox) (interpreter)
 * [lukemerrick/JuLox.jl](https://github.com/lukemerrick/JuLox.jl) (interpreter)
+* [penelopeysm/Lox.jl](https://github.com/penelopeysm/Lox.jl) (interpreter)
 
 # Kotlin
 
