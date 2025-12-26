@@ -444,6 +444,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [zhjngli/rustlox](https://github.com/zhjngli/rustlox) (tree-walk interpreter)
 * [Cheshulko/Lox-interpreter-rs](https://github.com/Cheshulko/Lox-interpreter-rs) (interpreter)
 * [behai-nguyen/rlox](https://github.com/behai-nguyen/rlox) (interpreter, including all author-provided test scripts)
+* [francescoaristei/rox](https://github.com/francescoaristei/rox) (tree-walk interpreter)
 
 # Scala
 
