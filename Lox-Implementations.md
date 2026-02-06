@@ -189,7 +189,6 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # Go
 
-* [kirochk4/goloxx](https://github.com/kirochk4/goloxx)
 * [aliwalker/golox](https://github.com/aliwalker/golox)
 * [dabbertorres/golox](https://github.com/dabbertorres/golox)
 * [goropikari/golox](https://github.com/goropikari/golox) (interpreter)
