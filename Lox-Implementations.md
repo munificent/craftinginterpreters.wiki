@@ -229,6 +229,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 # Java
 
+* [AbhinavAKurup/jlack](https://github.com/AbhinavAKurup/jlack) (unique language with extra features)
 * [AmrDeveloper/Tank](https://github.com/AmrDeveloper/Tank) 
 * [BlinkLang/BlinkLang](https://github.com/BlinkLang/BlinkLang) 
 * [caique/jlox](https://github.com/caique/jlox)
