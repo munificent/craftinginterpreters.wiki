@@ -343,6 +343,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [Esamanoaz/plox](https://github.com/Esamanoaz/plox) (interpreter)
 * [iechevarria/pylox](https://github.com/iechevarria/pylox)
 * [JHonaker/pylox](https://github.com/JHonaker/pylox)
+* [lonelycoder306/plox](https://github.com/lonelycoder306/plox) (Libraries, builtin functions, imports, arrays, I/O, and much more.)
 * [kathleenbanawa/pylox](https://github.com/kathleenbanawa/pylox)
 * [kinshukk/pyterpreter](https://github.com/kinshukk/pyterpreter)
 * [kris-gaudel/py-lox](https://github.com/kris-gaudel/py-lox) (interpreter)
