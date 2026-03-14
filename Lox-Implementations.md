@@ -83,6 +83,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [yzabuair/cpplox](https://github.com/yzabuair/cpplox) (A Lox tree-walk interpreter in C++)
 * [ttheghost/loxpp-interpreter](https://github.com/ttheghost/loxpp-interpreter) (Tree-Walk Interpreter in cpp)
 * [ananthvk/cpp-lox](https://github.com/ananthvk/cpp-lox) (bytecode + bytecode serialization)
+* [penelopeysm/lox-cpp](https://github.com/penelopeysm/lox-cpp) (bytecode)
 
 # C#
 
