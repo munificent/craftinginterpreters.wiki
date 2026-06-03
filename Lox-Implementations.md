@@ -388,6 +388,8 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [barisozmen/ruby_on_lox](https://github.com/barisozmen/ruby_on_lox/) (jlox, implements each chapter in a discrete commit)
 
 # Rust
+
+* [1ort/lox.rs](https://github.com/1ort/lox.rs) (tree-walk interpreter)
 * [fampiyush/rlox](https://github.com/fampiyush/rlox) (Tree-walk Interpreter)
 * [hln33/rlox](https://github.com/hln33/rlox) (Tree-walk Interpreter)
 * [vortexofdoom/crafting-interpreters-rust](https://github.com/vortexofdoom/crafting-interpreters-rust)
