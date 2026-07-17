@@ -460,6 +460,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [zooeywm/zloxer](https://github.com/zooeywm/zloxer) (tree-walk interpreter)
 * [studentenherz/rlox](https://github.com/studentenherz/rlox) (Tree-walk Interepreter, passes `jlox` tests*)
 * [kmlupreti/rlox_treewalk](https://github.com/kmlupreti/rlox) (tree-walk interpreter)
+* [tidefield/lox-rs](https://github.com/tidefield/lox-rs) (tree-walk interpreter)
 
 # Scala
 
