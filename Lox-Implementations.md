@@ -189,6 +189,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 
 * [JulStrat/loxip](https://github.com/JulStrat/loxip) (interpreter - work in progress)
 * [jdehaan2014/fplox](https://github.com/jdehaan2014/fplox) (bytecode virtual machine)
+* [tangorcraft/fplox-vm](https://github.com/tangorcraft/fplox-vm) (bytecode vm)
 
 # Go
 
