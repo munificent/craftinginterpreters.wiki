@@ -320,6 +320,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [Nrosa01/OdinLox](https://github.com/Nrosa01/OdinLox) (bytecode)
 * [Noahdyn/olox](https://github.com/Noahdyn/olox) (bytecode)
 * [shettysach/Loxi](https://github.com/shettysach/loxi) (bytecode with a [playground](https://shettysach.github.io/Loxi/))
+* [nickharrismcr/Odlox](https://github.com/nickharrismcr/Odlox) (bytecode with extensive language additions, imports, exceptions and raylib bindings)
 
 # Onyx
 
