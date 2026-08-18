@@ -538,3 +538,4 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [zlw/zlox](https://github.com/zlw/zlox) (bytecode)
 * [tushyagupta81/interpreter-zig](https://github.com/tushyagupta81/interpreter-zig)
 * [tumirnix/exla/zig-lox](https://codeberg.org/tumirnix/exla) (bytecode)
+* [Himumi/loz](https://github.com/Himumi/loz) (DoD tree-walk interpreter)
