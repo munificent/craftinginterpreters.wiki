@@ -85,6 +85,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [ananthvk/cpp-lox](https://github.com/ananthvk/cpp-lox) (bytecode + bytecode serialization)
 * [penelopeysm/lox-cpp](https://github.com/penelopeysm/lox-cpp) (bytecode)
 * [musabkas/crafting-interpreter](https://github.com/musabkas/crafting-interpreter) (Lox interpreter - Loxi - in C++)
+* [IDragnev/cpplox](https://github.com/IDragnev/cpplox) (bytecode + extended language)
 
 # C#
 
@@ -464,6 +465,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [studentenherz/rlox](https://github.com/studentenherz/rlox) (Tree-walk Interepreter, passes `jlox` tests*)
 * [kmlupreti/rlox_treewalk](https://github.com/kmlupreti/rlox) (tree-walk interpreter)
 * [tidefield/lox-rs](https://github.com/tidefield/lox-rs) (tree-walk interpreter)
+* [IDragnev/rlox](https://github.com/IDragnev/rlox) (tree-walk interpreter)
 
 # Scala
 
