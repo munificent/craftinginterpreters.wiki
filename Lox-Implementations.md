@@ -62,7 +62,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [flyingalex/cpp_lox](https://github.com/flyingalex/cpp_lox)(interpreter)
 * [GeneralPoxter/lox](https://github.com/GeneralPoxter/lox) (interpreter + extra challenges)
 * [hashemi/cloxpp](https://github.com/hashemi/cloxpp) (bytecode)
-* [Jeff-Mott-OR/cpplox](https://github.com/Jeff-Mott-OR/cpplox)
+* [Jeff-Mott-OR/cpplox](https://github.com/Jeff-Mott-OR/cpplox) (faster than clox)
 * [mspraggs/loxx](https://github.com/mspraggs/loxx)
 * [pkusensei/clox](https://github.com/pkusensei/clox) (bytecode)
 * [rkirsling/cclox](https://github.com/rkirsling/cclox)
