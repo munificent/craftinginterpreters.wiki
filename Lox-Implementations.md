@@ -49,6 +49,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [paudsu01/clox](https://github.com/paudsu01/clox) (bytecode)
 * [stjmm/loxOverride](https://github.com/stjmm/loxOverride) (clox w/ challenges and extra features)
 * [shelter-kytty/hammer-interpreter](https://github.com/shelter-kytty/hammer-interpreter) (functional language implementation based on CLox. Includes an AST phase, tail calls)
+* [thecount12/lux](https://github.com/thecount12/lux) (bytecode, extended) Plan 9 C (`8c`/`mk`) with POSIX port. Site: [luxlang.dev](https://luxlang.dev)
 
 # C++
 
