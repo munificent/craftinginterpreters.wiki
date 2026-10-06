@@ -497,6 +497,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [SwampThingTom/swift-lox](https://github.com/SwampThingTom/swift-lox)
 * [woolsweater/slox](https://github.com/woolsweater/slox)
 * [RevLogi/slox](https://github.com/RevLogi/slox)
+* [GoldfieldGeek/KDFLox](https://github.com/GoldfieldGeek/KDFLox) (Both)
 
 
 # TypeScript
