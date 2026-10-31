@@ -121,6 +121,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [escobar-west/csLox](https://github.com/escobar-west/cslox) (interpreter)
 * [campierce/cslox](https://github.com/campierce/cslox)
 * [reacheight/crafting](https://github.com/reacheight/crafting) (tree-walk implementation with basic pattern-matching support, written in C# 15 using functional programming elements)
+* [https://github.com/jibedoubleve/le-compilateur](jibedoubleve/le-compilateur) (tree-walk interpreter with demo)
 
 # Ceylon
 
