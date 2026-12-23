@@ -214,6 +214,7 @@ Are you porting jlox or clox to another language? Feel free to add it to this pa
 * [michael-go/lox](https://github.com/michael-go/lox) (interpreter, under [golox/](https://github.com/michael-go/lox/tree/main/golox) folder)
 * [nickharrismcr/glox](https://github.com/nickharrismcr/glox) (bytecode with extensive language additions, imports, exceptions, concurrency and raylib-go integration)
 * [t3snake/golox](https://github.com/t3snake/golox) (jlox port in go, clears all tests in codecrafters test suite)
+* [Zacscript](https://github.com/tessjohn/zacscript) is a Lox-derived bytecode language written in Go, with delegation instead of inheritance. [Try it in your browser](https://tessjohn.github.io/zacscript/).
 
 
 # Hack
